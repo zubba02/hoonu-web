@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>hoonu. Maldives sea surface temperature</title>
+<meta name="description" content="Daily sea surface temperature for the Maldives: satellite observations, a 10-day forecast, coral bleaching heat-stress and marine heatwave warnings for every atoll, and four decades of history at any point.">
+<meta property="og:title" content="hoonu. Maldives sea temperature and coral heat stress">
+<meta property="og:description" content="Satellite SST, 10-day forecast, bleaching alerts and marine heatwave warnings for every atoll. Tap the map for 40 years of history at any spot.">
+<meta name="theme-color" content="#092c3c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/hoonu.css">
+</head>
+<body>
+<div class="app" id="app">
+
+  <header class="bar">
+    <a class="brand" href="./" aria-label="hoonu sea temperature, home">
+      <svg viewBox="0 0 34 34" width="34" height="34" aria-hidden="true"><path d="M14 4.5a3 3 0 0 1 6 0v13.2a6 6 0 1 1-6 0Z"/><path d="M17 11v10" stroke-width="3.2"/><circle cx="17" cy="23" r="2.6" fill="currentColor" stroke="none"/><path d="M1.5 30c2.5-2.4 4.5-2.4 7 0s4.5 2.4 7 0" opacity=".55"/><path d="M18.5 30c2.5-2.4 4.5-2.4 7 0s4.5 2.4 7 0" opacity=".55"/></svg>
+      <span class="brand-lockup"><span class="brand-name">hoonu<span class="brand-stop">.</span></span><span class="brand-kicker">SEA TEMPERATURE / MALDIVES</span></span>
+    </a>
+    <div class="bar-pick">
+      <div class="seg mode" role="group" aria-label="What to show">
+        <button data-mode="live" aria-pressed="true">Now &amp; forecast</button><button data-mode="archive" aria-pressed="false">Past years</button>
+      </div>
+      <div class="datepick" id="livePick">
+        <button class="ib" id="prevDay" aria-label="Previous day"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg></button>
+        <label class="sel"><span class="vh">Day</span><select id="daySel"></select></label>
+        <button class="ib" id="nextDay" aria-label="Next day"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg></button>
+      </div>
+      <div class="datepick" id="archPick" hidden>
+        <button class="ib" id="prevMon" aria-label="Previous month"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg></button>
+        <label class="sel"><span class="vh">Month</span><select id="monSel"></select></label>
+        <label class="sel"><span class="vh">Year</span><select id="yearSel"></select></label>
+        <button class="ib" id="nextMon" aria-label="Next month"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg></button>
+      </div>
+      <label class="sel jump"><span class="vh">Go to atoll</span><select id="atollSel"><option value="">Go to atoll…</option></select></label>
+      <p class="run" id="runInfo"></p>
+    </div>
+    <div class="bar-end">
+      <div class="seg" role="group" aria-label="Units">
+        <button data-units="C" aria-pressed="true">°C</button><button data-units="F" aria-pressed="false">°F</button>
+      </div>
+      <button class="ib" id="themeBtn" aria-label="Switch between light and dark"><svg viewBox="0 0 16 16"><path d="M8 1.5a6.5 6.5 0 1 0 6.5 6.5A5 5 0 0 1 8 1.5Z"/></svg></button>
+      <button class="tag" id="discBtn">Experimental</button>
+      <a class="link" href="bulletin.html">Bulletin</a>
+      <a class="link" href="about.html">About</a>
+    </div>
+  </header>
+
+  <div class="ribbon" id="ribbon" hidden></div>
+
+  <main class="stage">
+    <section class="mapwrap" aria-label="Sea temperature map">
+      <div id="map" class="map"></div>
+      <div class="atlas-map-index" id="mapIndex" aria-hidden="true"><span class="status-ping"></span> <span id="mapIndexText">SATELLITE SST</span> <span class="map-index-slash">/</span> MALDIVES</div>
+      <nav class="layers" id="layers" aria-label="Map layer"></nav>
+
+      <div class="tools">
+        <button class="ib" id="zoomIn" aria-label="Zoom in"><svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg></button>
+        <button class="ib" id="zoomOut" aria-label="Zoom out"><svg viewBox="0 0 16 16"><path d="M3 8h10"/></svg></button>
+        <button class="ib" id="zoomFit" aria-label="Show all of the Maldives"><svg viewBox="0 0 16 16"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></button>
+        <button class="ib" id="locBtn" aria-label="Go to my location"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="3"/><path d="M8 1v2.5M8 12.5V15M1 8h2.5M12.5 8H15"/></svg></button>
+        <button class="ib" id="optBtn" aria-label="Map options" aria-expanded="false"><svg viewBox="0 0 16 16"><path d="M2 4h7M12 4h2M2 8h2M7 8h7M2 12h8M13 12h1"/><circle cx="10.5" cy="4" r="1.5"/><circle cx="5.5" cy="8" r="1.5"/><circle cx="11.5" cy="12" r="1.5"/></svg></button>
+        <div class="pop" id="optPop" hidden>
+          <fieldset><legend>Background map</legend>
+            <label><input type="radio" name="basemap" value="satellite" checked> Satellite</label>
+            <label><input type="radio" name="basemap" value="light"> Light map</label>
+            <label><input type="radio" name="basemap" value="dark"> Dark map</label>
+          </fieldset>
+          <label><input type="checkbox" id="optBadges" checked> Atoll warning badges</label>
+          <label><input type="checkbox" id="optLabels" checked> Atoll names</label>
+          <label><input type="checkbox" id="optSmooth" checked> Smooth colours</label>
+          <label class="rng">Layer strength <input type="range" id="optAlpha" min="30" max="100" step="5" value="80"></label>
+        </div>
+      </div>
+
+      <div class="map-helper" id="mapHelper" aria-hidden="true"><span class="map-helper-icon">+</span><span><strong>Explore the water</strong><small>Click any point for its temperature, forecast and 40-year history</small></span></div>
+      <div class="legend" id="legend"></div>
+      <div class="tip" id="tip" hidden></div>
+      <div class="mapmsg" id="mapMsg" hidden></div>
+    </section>
+
+    <aside class="panel" id="panel" data-sheet="peek" aria-label="Details">
+      <button class="grip" id="grip" aria-label="Show or hide details"><i></i><span id="gripText">Tap the map for details</span></button>
+      <div class="panel-section-label"><span class="signal-dot"></span> <span id="paneLabel">LOCATION INSIGHTS</span> <span class="panel-section-count" id="paneCount">01 / 03</span></div>
+      <div class="tabs" role="tablist">
+        <button role="tab" data-tab="point" aria-selected="true">This point</button>
+        <button role="tab" data-tab="years" aria-selected="false">Past years</button>
+        <button role="tab" data-tab="warn" aria-selected="false">Warnings <b class="tab-dot" id="warnDot" hidden></b></button>
+      </div>
+      <div class="pane" id="pane"></div>
+    </aside>
+  </main>
+
+  <footer class="time">
+    <div class="time-intro"><span class="time-intro-bar"></span><span id="timeIntro">SST TIMELINE<small>Satellite · forecast</small></span></div>
+    <div class="tctl">
+      <button class="ib" id="stepBack" aria-label="Step back"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg></button>
+      <button class="play" id="playBtn" aria-label="Play"><svg viewBox="0 0 16 16"><path class="i-play" d="M4.5 2.5v11l9-5.5z"/><path class="i-pause" d="M4 2.5h3v11H4zM9 2.5h3v11H9z"/></svg></button>
+      <button class="ib" id="stepFwd" aria-label="Step forward"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg></button>
+    </div>
+    <div class="tnow"><strong id="tMain">--</strong><span id="tSub"></span></div>
+    <div class="track" id="track" role="slider" tabindex="0" aria-label="Time" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
+      <div class="fczone" id="fcZone"></div>
+      <svg class="spark" id="spark" preserveAspectRatio="none"></svg>
+      <div class="ticks" id="ticks"></div>
+      <div class="nowmark" id="nowMark" hidden><span>forecast</span></div>
+      <div class="thumb" id="thumb"></div>
+    </div>
+    <button class="btn ghost" id="latestBtn" hidden>Latest</button>
+  </footer>
+</div>
+
+<dialog class="modal" id="disc">
+  <h2>Experimental monitoring</h2>
+  <p>hoonu. combines satellite sea surface temperature from NOAA Coral Reef Watch with a global ocean model forecast. It is a research product from The Maldives National University and has not been validated against in-water measurements in the Maldives.</p>
+  <p>Coral bleaching alert levels follow the NOAA Coral Reef Watch method and describe <em>heat stress</em>, not confirmed bleaching. Forecast heat stress is uncertain beyond a few days.</p>
+  <p>For official advice, contact the <a href="https://www.mmri.gov.mv/" target="_blank" rel="noopener">Maldives Marine Research Institute</a> and the <a href="https://www.meteorology.gov.mv/" target="_blank" rel="noopener">Maldives Meteorological Service</a>.</p>
+  <form method="dialog"><button class="btn primary" autofocus>Show the map</button></form>
+</dialog>
+
+<noscript><p style="padding:2rem">This map needs JavaScript.</p></noscript>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="data/meta.js"></script>
+<script src="data/warnings.js"></script>
+<script src="js/hoonu.js"></script>
+</body>
+</html>

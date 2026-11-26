@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About hoonu. Maldives sea surface temperature</title>
+<meta name="description" content="How hoonu. measures, forecasts and warns about sea surface temperature and coral bleaching heat stress in the Maldives: data sources, methods and limitations.">
+<meta name="theme-color" content="#092c3c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/hoonu.css">
+<script>try{var t=localStorage.getItem('hoonu-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body class="doc">
+<header class="bar">
+  <a class="brand" href="./" aria-label="hoonu, back to the map">
+    <svg viewBox="0 0 34 34" width="34" height="34" aria-hidden="true"><path d="M14 4.5a3 3 0 0 1 6 0v13.2a6 6 0 1 1-6 0Z"/><path d="M17 11v10" stroke-width="3.2"/><circle cx="17" cy="23" r="2.6" fill="currentColor" stroke="none"/><path d="M1.5 30c2.5-2.4 4.5-2.4 7 0s4.5 2.4 7 0" opacity=".55"/><path d="M18.5 30c2.5-2.4 4.5-2.4 7 0s4.5 2.4 7 0" opacity=".55"/></svg>
+    <span class="brand-lockup"><span class="brand-name">hoonu<span class="brand-stop">.</span></span><span class="brand-kicker">SEA TEMPERATURE / MALDIVES</span></span>
+  </a>
+  <div class="bar-pick"></div>
+  <div class="bar-end"><a class="link" href="bulletin.html">Bulletin</a><a class="back-map" href="./">Open the map</a></div>
+</header>
+
+<main class="doc-wrap">
+  <span class="kick">ABOUT</span>
+  <h1>Sea temperature and coral heat stress for every atoll</h1>
+  <p class="lede">hoonu. (ހޫނު, “heat”) tracks how warm the sea around the Maldives is today, how warm it is forecast to be over the next ten days, how that compares with the last four decades, and whether the heat is building up enough to bleach coral.</p>
+  <nav class="toc"><a href="#use">Using the map</a><a href="#warn">Warnings</a><a href="#data">Data</a><a href="#methods">Methods</a><a href="#limits">Limitations</a><a href="#credits">Credits</a></nav>
+
+  <div class="callout"><p><strong>Experimental research product.</strong> hoonu. has not been validated against in-water temperature loggers in the Maldives. It is not an official warning service. For official advice contact the <a href="https://www.mmri.gov.mv/">Maldives Marine Research Institute</a> and the <a href="https://www.meteorology.gov.mv/">Maldives Meteorological Service</a>.</p></div>
+
+  <h2 id="use">Using the map</h2>
+  <ul>
+    <li><strong>Now &amp; forecast</strong> shows the last 30 days of satellite data and a 10-day forecast. Drag the timeline or press play. The hatched part of the timeline is the forecast.</li>
+    <li><strong>Past years</strong> switches the map to monthly sea temperature since 1985. You can show the monthly mean, its anomaly, the peak heat stress of each year, or the warming trend at each point.</li>
+    <li><strong>Click anywhere in the water</strong> to see the temperature there, its forecast, and a full history: annual means with trend, every month since 1985, this year against normal, the seasonal cycle, peak heat stress and marine heatwave days for every year.</li>
+    <li><strong>Warnings</strong> lists every atoll with its current and forecast heat-stress level. Coloured badges on the map show the same. A printable <a href="bulletin.html">bulletin</a> and a machine-readable <a href="warnings.json">warnings.json</a> are updated with each run.</li>
+    <li>Every view has its own link: use <em>Copy link</em> to share exactly what you see. Data at a point can be downloaded as CSV.</li>
+  </ul>
+
+  <h2 id="warn">How warnings work</h2>
+  <p>Warnings combine two widely used, peer-reviewed indicators.</p>
+  <h3>Coral bleaching heat stress (NOAA Coral Reef Watch)</h3>
+  <p>Corals start to bleach when the water stays about 1 °C above the usual temperature of the warmest month (the <em>maximum monthly mean</em>, MMM) for weeks. The <strong>Coral Bleaching HotSpot</strong> is how far today’s temperature is above the MMM. <strong>Degree Heating Weeks</strong> (DHW) add up HotSpots of 1 °C or more over the last 12 weeks. Together they set the alert level:</p>
+  <table>
+    <thead><tr><th>Level</th><th>Definition</th><th>Likely impact</th></tr></thead>
+    <tbody>
+      <tr><td><span class="sw" style="background:#c6e8f2"></span>No stress</td><td>HotSpot ≤ 0</td><td>–</td></tr>
+      <tr><td><span class="sw" style="background:#fff06a"></span>Bleaching Watch</td><td>0 &lt; HotSpot &lt; 1</td><td>–</td></tr>
+      <tr><td><span class="sw" style="background:#f8b133"></span>Bleaching Warning</td><td>HotSpot ≥ 1 and DHW &lt; 4</td><td>Possible bleaching</td></tr>
+      <tr><td><span class="sw" style="background:#e8302a"></span>Alert Level 1</td><td>HotSpot ≥ 1 and 4 ≤ DHW &lt; 8</td><td>Significant bleaching likely</td></tr>
+      <tr><td><span class="sw" style="background:#a41a22"></span>Alert Level 2</td><td>HotSpot ≥ 1 and 8 ≤ DHW &lt; 12</td><td>Severe bleaching and significant mortality likely</td></tr>
+      <tr><td><span class="sw" style="background:#6b1020"></span>Alert Levels 3–5</td><td>DHW ≥ 12, 16, 20</td><td>Multi-species to near-complete mortality likely</td></tr>
+    </tbody>
+  </table>
+  <p>The map shows the 7-day maximum level, as NOAA does, so a single cool day does not hide ongoing stress.</p>
+  <h3>Marine heatwaves (Hobday et al. 2016)</h3>
+  <p>A marine heatwave is five or more days with temperature above the 90th percentile for that time of year (1991–2020), with gaps of two days or less joined up. Its category depends on how far above normal it gets, in multiples of the gap between normal and the 90th percentile: moderate (1–2×), strong (2–3×), severe (3–4×) and extreme (more than 4×).</p>
+  <h3>Atoll levels</h3>
+  <p>For each atoll, the level is the one reached by at least 10% of the satellite pixels in its area (the 90th percentile, the approach NOAA uses for its regional virtual stations). Bleaching levels set the public scale; a marine heatwave on its own raises an atoll to <em>Watch</em> (moderate or strong) or <em>Warning</em> (severe or extreme). The forecast level is the highest reached in the next ten days. Atoll areas are approximate rectangles.</p>
+
+  <h2 id="data">Data</h2>
+  <dl class="vars">
+    <dt>Observations</dt><dd><a href="https://coralreefwatch.noaa.gov/product/5km/">NOAA Coral Reef Watch CoralTemp v3.1</a>, daily, 5 km (0.05°), 1985 to yesterday: sea surface temperature, Coral Bleaching HotSpot and Degree Heating Weeks. Downloaded from NOAA CoastWatch ERDDAP (mirror: PacIOOS).</dd>
+    <dt>Archive</dt><dd>The same CoralTemp record, every 5th pixel (0.25°, about 28 km), from 1 January 1985.</dd>
+    <dt>Forecast</dt><dd><a href="https://data.marine.copernicus.eu/product/GLOBAL_ANALYSISFORECAST_PHY_001_024/description">Copernicus Marine Service Global Ocean Physics Analysis and Forecast</a> (Mercator Ocean International), 1/12°, daily means, 10 days, top model level (0.5 m). If Copernicus is unreachable, the same Mercator forecast is taken from the <a href="https://open-meteo.com/en/docs/marine-weather-api">Open-Meteo Marine API</a>.</dd>
+    <dt>Base maps</dt><dd>Esri World Imagery; © OpenStreetMap contributors, © CARTO.</dd>
+  </dl>
+
+  <h2 id="methods">Methods</h2>
+  <ol>
+    <li><strong>Climatology.</strong> For each 0.25° cell, the daily mean and 90th percentile for 1991–2020 are computed with an 11-day window and smoothed with a 31-day running mean (Hobday et al. 2016). Monthly normals are averages of the daily climatology.</li>
+    <li><strong>Anomalies</strong> on the 5 km map and in the forecast are differences from this climatology, interpolated to each grid.</li>
+    <li><strong>Maximum monthly mean.</strong> Taken directly from Coral Reef Watch at 5 km (SST minus HotSpot), so local HotSpot and DHW match NOAA’s products.</li>
+    <li><strong>Forecast bias adjustment.</strong> Ocean models can be a few tenths of a degree warmer or cooler than satellite data. The forecast is shifted, cell by cell, by its difference from the mean of the last three days of satellite data (smoothed, limited to ±1.5 °C). The adjustment used in each run is shown on this page’s data.</li>
+    <li><strong>Forecast heat stress.</strong> Forecast HotSpots are added to the last 12 weeks of observed HotSpots to project DHW and alert levels. Marine heatwaves in the forecast are detected over the last 60 days of observations plus the forecast.</li>
+    <li><strong>Trends</strong> are ordinary least-squares fits to annual means of complete years, with a 95% confidence interval from the standard error.</li>
+  </ol>
+  <p id="runinfo"></p>
+
+  <h2 id="limits">Limitations</h2>
+  <ul>
+    <li>Satellite SST is a night-time temperature for the top ~20 cm, averaged over 5 km. Shallow lagoons, reef flats and harbours can be much warmer by day; deeper reefs can be cooler.</li>
+    <li>Pixels that touch islands can be missing or affected by land. The map fills small gaps from neighbouring pixels.</li>
+    <li>Forecast skill for SST anomalies falls with lead time; treat days 6–10 as a guide to direction, not exact values.</li>
+    <li>Alert levels indicate heat stress likely to cause bleaching. Whether corals actually bleach depends on species, depth, light, water flow and past exposure. Field observations are needed to confirm bleaching.</li>
+    <li>Archive statistics use the 0.25° cell nearest your point, so they describe the wider area, not a single reef.</li>
+  </ul>
+
+  <h2 id="credits">Credits and citation</h2>
+  <p>Developed by the Research Development Office, The Maldives National University. Contact: <a href="mailto:shuaib.rasheed@mnu.edu.mv">shuaib.rasheed@mnu.edu.mv</a>. Sister sites: raalhu. (waves) and vai. (rain and wind).</p>
+  <p>Please acknowledge the data providers when using hoonu. output:</p>
+  <ul>
+    <li>NOAA Coral Reef Watch. 2018, updated daily. NOAA Coral Reef Watch Version 3.1 Daily Global 5km Satellite Coral Bleaching Heat Stress Monitoring Product Suite (SST, HotSpot, Degree Heating Week). College Park, Maryland, USA: NOAA Coral Reef Watch. <a href="https://coralreefwatch.noaa.gov/">coralreefwatch.noaa.gov</a></li>
+    <li>Skirving, W. et al. (2020). CoralTemp and the Coral Reef Watch Coral Bleaching Heat Stress Product Suite Version 3.1. <em>Remote Sensing</em> 12, 3856.</li>
+    <li>E.U. Copernicus Marine Service Information. Global Ocean Physics Analysis and Forecast, GLOBAL_ANALYSISFORECAST_PHY_001_024. doi:10.48670/moi-00016</li>
+    <li>Hobday, A. J. et al. (2016). A hierarchical approach to defining marine heatwaves. <em>Progress in Oceanography</em> 141, 227–238.</li>
+  </ul>
+</main>
+<script src="data/meta.js"></script>
+<script>
+(function(){var m=(window.HOONU||{}).meta;if(!m)return;var e=document.getElementById('runinfo');
+e.innerHTML='<strong>This run:</strong> updated '+new Date(m.updated).toUTCString().replace(' GMT',' UTC')+'; satellite data to '+m.lastObs+'; forecast: '+(m.fcSource||'not available')+(m.fcBias!=null?' (median bias adjustment '+(m.fcBias>0?'−':'+')+Math.abs(m.fcBias).toFixed(2)+' °C)':'')+'.'+(m.demo?' <strong>Demonstration data.</strong>':'');})();
+</script>
+</body>
+</html>
