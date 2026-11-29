@@ -23,10 +23,8 @@
  .bl table td small { display:block; color:var(--ink2); font-size:11.5px; margin-top:2px; }
  .bl .lv { color:var(--ci); background:var(--cb); }
  .bl .tools-row { display:flex; gap:10px; margin-top:18px; flex-wrap:wrap; }
- .sst-note { border:1px solid var(--line); border-left:4px solid #0aa39f; background:var(--sea-soft); border-radius:12px; padding:14px 16px; margin-top:18px; font-size:13.5px; line-height:1.55; color:var(--ink); }
- .sst-note strong { color:var(--ink); }
  .demo-note { background:#e8eefc; color:#1f3570; border-radius:12px; padding:12px 16px; margin-top:18px; font-size:14px; }
- @media print { .sst-note { -webkit-print-color-adjust:exact; print-color-adjust:exact; } .bl-card { -webkit-print-color-adjust:exact; print-color-adjust:exact; } .lv,.sw { -webkit-print-color-adjust:exact; print-color-adjust:exact; } .doc-wrap table { font-size:11px; } .doc-wrap h1 { font-size:28px; } }
+ @media print { .bl-card { -webkit-print-color-adjust:exact; print-color-adjust:exact; } .lv,.sw { -webkit-print-color-adjust:exact; print-color-adjust:exact; } .doc-wrap table { font-size:11px; } .doc-wrap h1 { font-size:28px; } }
  @media (max-width:700px) { .bl-head { grid-template-columns:1fr; } .bl-meta { text-align:left; } .hide-sm { display:none; } }
 </style>
 </head>
@@ -63,7 +61,6 @@
   var h = '<div class="bl-head"><div><span class="kick">SEA TEMPERATURE BULLETIN</span><h1>Coral heat stress and marine heatwaves, Maldives</h1></div>' +
     '<div class="bl-meta">Issued ' + issued + ' (MVT)<br>Satellite data to ' + d(W.lastObs) + (last ? '<br>Outlook to ' + d(last) : '') + '</div></div>';
   if (W.demo) h += '<div class="demo-note"><strong>Demonstration bulletin.</strong> Built from synthetic data for testing; not real conditions.</div>';
-  h += '<div class="sst-note"><strong>About these temperatures.</strong> All values in this bulletin are <em>sea surface temperature</em> (SST): the temperature of the top few centimetres of the sea, the only layer satellites can measure. The night-time satellite value is calibrated to about 20 cm depth and averaged over 5 km pixels. The actual water temperature on a reef, in a lagoon or at depth can be different, because it also depends on the weather (sunshine, cloud, wind and rain), currents, tides, waves and vertical mixing, and on how shallow or enclosed the water is. On calm, sunny days shallow lagoons and reef flats can be much warmer than the values here, and deeper reefs can be cooler. Use in-water loggers or field measurements to confirm conditions at a particular site.</div>';
   h += '<div class="bl-card" style="--w1:' + SEV[sv][1] + ';--w2:' + SEV[sv][2] + '"><div class="k">MALDIVES · ' + SEV[sv][0].toUpperCase() + '</div><h2>' + N.headline + '</h2><p>Highest level now: ' + LVL[N.now][0] + (N.mhwNow ? ', ' + MHW[N.mhwNow][0].toLowerCase() + ' marine heatwave' : '') + '. Highest in the next 10 days: ' + LVL[N.peak][0] + (N.mhwPeak ? ', ' + MHW[N.mhwPeak][0].toLowerCase() + ' marine heatwave' : '') + '.</p></div>';
   h += '<h2>By atoll</h2><table><thead><tr><th>Atoll</th><th>SST now</th><th class="hide-sm">Anomaly</th><th class="hide-sm">DHW</th><th>Bleaching now</th><th>Heatwave now</th><th>Next 10 days</th></tr></thead><tbody>';
   var rows = W.atolls.slice().sort(function (a, b) { return sevOf(b.peak.level, b.peak.mhw) - sevOf(a.peak.level, a.peak.mhw) || (b.now.anom - a.now.anom); });
@@ -78,7 +75,7 @@
     [3, 'Heat stress of 4 °C-weeks or more. Significant bleaching likely; document bleaching and report to MMRI.'],
     [4, 'Heat stress of 8 °C-weeks or more. Severe bleaching and significant mortality likely.']].map(function (r) { return '<tr><td>' + lv(LVL, r[0]) + '</td><td>' + r[1] + '</td></tr>'; }).join('') +
     '<tr><td>' + lv(MHW, 1) + '</td><td>Marine heatwave: 5+ days above the 1991–2020 90th percentile. Categories rise from moderate to strong, severe and extreme.</td></tr></tbody></table>';
-  h += '<p style="font-size:13px;color:var(--ink2);margin-top:18px">Sources: NOAA Coral Reef Watch CoralTemp v3.1 (5 km satellite SST, HotSpot, DHW); forecast SST from an ocean model\'s top layer (about 0.5 m), adjusted to the satellite data; ' + (M.fcSource || 'no forecast this run') + '. Atoll level = level reached by at least 10% of the atoll area. Experimental product of the Research Development Office, The Maldives National University; not an official warning. For official advice contact the Maldives Marine Research Institute and the Maldives Meteorological Service.</p>';
+  h += '<p style="font-size:13px;color:var(--ink2);margin-top:18px">Sources: NOAA Coral Reef Watch CoralTemp v3.1 (5 km satellite SST, HotSpot, DHW); ' + (M.fcSource || 'no forecast this run') + '. Atoll level = level reached by at least 10% of the atoll area. Experimental product of the Research Development Office, The Maldives National University; not an official warning. For official advice contact the Maldives Marine Research Institute and the Maldives Meteorological Service.</p>';
   h += '<div class="tools-row noprint"><button class="btn primary" onclick="window.print()">Print or save as PDF</button><a class="btn" href="warnings.json" download>Download warnings.json</a><a class="btn" href="./#t=warn">Warnings on the map</a></div>';
   el.innerHTML = h;
 })();

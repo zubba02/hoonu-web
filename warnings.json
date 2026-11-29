@@ -1,27 +1,27 @@
 {
- "lastObs": "2026-11-26",
+ "lastObs": "2026-11-27",
  "atolls": [
   {
    "id": "HA",
    "name": "Haa Alif",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 29.88,
-    "anom": 1.16,
-    "hs": 0.18,
+    "sst": 30.05,
+    "anom": 1.34,
+    "hs": 0.32,
     "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.16,
-    "trend7": -0.19
+    "sstMax": 30.26,
+    "trend7": 0.03
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.0,
-    "sstMax": 30.16
+    "sstMax": 30.26
    },
    "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
@@ -29,23 +29,23 @@
    "id": "HDh",
    "name": "Haa Dhaalu",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 29.86,
-    "anom": 1.21,
-    "hs": 0.17,
+    "sst": 29.94,
+    "anom": 1.29,
+    "hs": 0.24,
     "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.02,
-    "trend7": -0.07
+    "sstMax": 30.07,
+    "trend7": 0.04
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.0,
-    "sstMax": 30.02
+    "sstMax": 30.07
    },
    "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
@@ -53,23 +53,23 @@
    "id": "Sh",
    "name": "Shaviyani",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 29.92,
-    "anom": 1.28,
-    "hs": 0.25,
+    "sst": 30.03,
+    "anom": 1.39,
+    "hs": 0.32,
     "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.15,
-    "trend7": 0.05
+    "sstMax": 30.18,
+    "trend7": 0.14
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.0,
-    "sstMax": 30.15
+    "sstMax": 30.18
    },
    "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
@@ -77,16 +77,16 @@
    "id": "N",
    "name": "Noonu",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 30.12,
-    "anom": 1.49,
-    "hs": 0.39,
+    "sst": 30.1,
+    "anom": 1.48,
+    "hs": 0.41,
     "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
     "sstMax": 30.28,
-    "trend7": 0.19
+    "trend7": 0.15
    },
    "peak": {
     "level": 1,
@@ -101,15 +101,15 @@
    "id": "R",
    "name": "Raa",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 29.99,
-    "anom": 1.36,
-    "hs": 0.37,
+    "sst": 29.95,
+    "anom": 1.33,
+    "hs": 0.3,
     "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.13,
+    "sstMax": 30.12,
     "trend7": 0.16
    },
    "peak": {
@@ -117,7 +117,7 @@
     "date": null,
     "mhw": 2,
     "dhw": 0.0,
-    "sstMax": 30.13
+    "sstMax": 30.12
    },
    "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
@@ -125,23 +125,23 @@
    "id": "B",
    "name": "Baa",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 30.11,
-    "anom": 1.46,
-    "hs": 0.56,
+    "sst": 30.07,
+    "anom": 1.42,
+    "hs": 0.45,
     "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.32,
-    "trend7": 0.21
+    "sstMax": 30.17,
+    "trend7": 0.34
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.0,
-    "sstMax": 30.32
+    "sstMax": 30.17
    },
    "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
@@ -149,16 +149,16 @@
    "id": "Lh",
    "name": "Lhaviyani",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 30.13,
-    "anom": 1.48,
-    "hs": 0.41,
+    "sst": 30.21,
+    "anom": 1.56,
+    "hs": 0.45,
     "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
     "sstMax": 30.28,
-    "trend7": 0.21
+    "trend7": 0.36
    },
    "peak": {
     "level": 1,
@@ -173,23 +173,23 @@
    "id": "K",
    "name": "Kaafu (Mal\u00e9)",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 30.05,
-    "anom": 1.43,
-    "hs": 0.41,
+    "sst": 29.97,
+    "anom": 1.36,
+    "hs": 0.34,
     "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.18,
-    "trend7": 0.11
+    "sstMax": 30.16,
+    "trend7": 0.23
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.0,
-    "sstMax": 30.18
+    "sstMax": 30.16
    },
    "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
@@ -197,71 +197,71 @@
    "id": "AA",
    "name": "Alif Alif",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 29.98,
-    "anom": 1.32,
-    "hs": 0.48,
+    "sst": 29.84,
+    "anom": 1.19,
+    "hs": 0.31,
     "dhw": 0.3,
+    "mhw": 1,
+    "mhwFrac": 1.0,
+    "sstMax": 29.96,
+    "trend7": 0.01
+   },
+   "peak": {
+    "level": 1,
+    "date": null,
+    "mhw": 1,
+    "dhw": 0.3,
+    "sstMax": 29.96
+   },
+   "status": "Bleaching Watch now (heat stress 0.3 \u00b0C-weeks); moderate marine heatwave in progress."
+  },
+  {
+   "id": "ADh",
+   "name": "Alif Dhaal",
+   "now": {
+    "date": "2026-11-27",
+    "level": 1,
+    "sst": 29.76,
+    "anom": 1.14,
+    "hs": 0.37,
+    "dhw": 0.1,
+    "mhw": 1,
+    "mhwFrac": 1.0,
+    "sstMax": 29.99,
+    "trend7": 0.21
+   },
+   "peak": {
+    "level": 1,
+    "date": null,
+    "mhw": 1,
+    "dhw": 0.1,
+    "sstMax": 29.99
+   },
+   "status": "Bleaching Watch now (heat stress 0.1 \u00b0C-weeks); moderate marine heatwave in progress."
+  },
+  {
+   "id": "V",
+   "name": "Vaavu",
+   "now": {
+    "date": "2026-11-27",
+    "level": 1,
+    "sst": 29.94,
+    "anom": 1.33,
+    "hs": 0.35,
+    "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.18,
+    "sstMax": 30.11,
     "trend7": 0.11
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
-    "dhw": 0.3,
-    "sstMax": 30.18
-   },
-   "status": "Bleaching Watch now (heat stress 0.3 \u00b0C-weeks); strong marine heatwave in progress."
-  },
-  {
-   "id": "ADh",
-   "name": "Alif Dhaal",
-   "now": {
-    "date": "2026-11-26",
-    "level": 1,
-    "sst": 29.9,
-    "anom": 1.27,
-    "hs": 0.46,
-    "dhw": 0.1,
-    "mhw": 2,
-    "mhwFrac": 1.0,
-    "sstMax": 30.1,
-    "trend7": 0.29
-   },
-   "peak": {
-    "level": 1,
-    "date": null,
-    "mhw": 2,
-    "dhw": 0.1,
-    "sstMax": 30.1
-   },
-   "status": "Bleaching Watch now (heat stress 0.1 \u00b0C-weeks); strong marine heatwave in progress."
-  },
-  {
-   "id": "V",
-   "name": "Vaavu",
-   "now": {
-    "date": "2026-11-26",
-    "level": 1,
-    "sst": 30.08,
-    "anom": 1.46,
-    "hs": 0.53,
     "dhw": 0.0,
-    "mhw": 2,
-    "mhwFrac": 1.0,
-    "sstMax": 30.19,
-    "trend7": 0.39
-   },
-   "peak": {
-    "level": 1,
-    "date": null,
-    "mhw": 2,
-    "dhw": 0.0,
-    "sstMax": 30.19
+    "sstMax": 30.11
    },
    "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
@@ -269,23 +269,23 @@
    "id": "M",
    "name": "Meemu",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 30.04,
-    "anom": 1.42,
-    "hs": 0.44,
+    "sst": 29.98,
+    "anom": 1.37,
+    "hs": 0.39,
     "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.08,
-    "trend7": 0.48
+    "sstMax": 30.04,
+    "trend7": 0.19
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.0,
-    "sstMax": 30.08
+    "sstMax": 30.04
    },
    "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
@@ -293,23 +293,23 @@
    "id": "F",
    "name": "Faafu",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 30.0,
-    "anom": 1.35,
-    "hs": 0.52,
+    "sst": 29.92,
+    "anom": 1.28,
+    "hs": 0.46,
     "dhw": 0.3,
     "mhw": 2,
     "mhwFrac": 0.98,
-    "sstMax": 30.09,
-    "trend7": 0.39
+    "sstMax": 30.0,
+    "trend7": 0.12
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.3,
-    "sstMax": 30.09
+    "sstMax": 30.0
    },
    "status": "Bleaching Watch now (heat stress 0.3 \u00b0C-weeks); strong marine heatwave in progress."
   },
@@ -317,16 +317,16 @@
    "id": "Dh",
    "name": "Dhaalu",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 30.06,
-    "anom": 1.42,
-    "hs": 0.59,
+    "sst": 30.0,
+    "anom": 1.36,
+    "hs": 0.58,
     "dhw": 0.3,
     "mhw": 2,
     "mhwFrac": 1.0,
     "sstMax": 30.17,
-    "trend7": 0.48
+    "trend7": 0.13
    },
    "peak": {
     "level": 1,
@@ -341,23 +341,23 @@
    "id": "Th",
    "name": "Thaa",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 30.13,
-    "anom": 1.49,
-    "hs": 0.64,
+    "sst": 30.07,
+    "anom": 1.43,
+    "hs": 0.59,
     "dhw": 0.2,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.26,
-    "trend7": 0.59
+    "sstMax": 30.29,
+    "trend7": 0.37
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.2,
-    "sstMax": 30.26
+    "sstMax": 30.29
    },
    "status": "Bleaching Watch now (heat stress 0.2 \u00b0C-weeks); strong marine heatwave in progress."
   },
@@ -365,23 +365,23 @@
    "id": "L",
    "name": "Laamu",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 30.11,
-    "anom": 1.48,
-    "hs": 0.53,
+    "sst": 30.06,
+    "anom": 1.44,
+    "hs": 0.52,
     "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.2,
-    "trend7": 0.53
+    "sstMax": 30.18,
+    "trend7": 0.29
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.0,
-    "sstMax": 30.2
+    "sstMax": 30.18
    },
    "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
@@ -389,23 +389,23 @@
    "id": "GA",
    "name": "Gaafu Alif",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 29.75,
-    "anom": 1.21,
-    "hs": 0.39,
+    "sst": 29.81,
+    "anom": 1.27,
+    "hs": 0.48,
     "dhw": 0.0,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.03,
-    "trend7": 0.23
+    "sstMax": 30.09,
+    "trend7": 0.06
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.0,
-    "sstMax": 30.03
+    "sstMax": 30.09
    },
    "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
@@ -413,23 +413,23 @@
    "id": "GDh",
    "name": "Gaafu Dhaalu",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 29.81,
-    "anom": 1.24,
-    "hs": 0.47,
+    "sst": 29.89,
+    "anom": 1.33,
+    "hs": 0.55,
     "dhw": 0.0,
     "mhw": 2,
-    "mhwFrac": 0.91,
-    "sstMax": 30.02,
-    "trend7": 0.36
+    "mhwFrac": 1.0,
+    "sstMax": 30.1,
+    "trend7": 0.3
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.0,
-    "sstMax": 30.02
+    "sstMax": 30.1
    },
    "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
@@ -437,47 +437,47 @@
    "id": "Gn",
    "name": "Fuvahmulah",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 29.77,
+    "sst": 29.78,
     "anom": 1.21,
-    "hs": 0.23,
+    "hs": 0.27,
     "dhw": 0.0,
-    "mhw": 1,
-    "mhwFrac": 0.8,
-    "sstMax": 29.88,
-    "trend7": 0.36
+    "mhw": 2,
+    "mhwFrac": 1.0,
+    "sstMax": 29.89,
+    "trend7": 0.33
    },
    "peak": {
     "level": 1,
     "date": null,
-    "mhw": 1,
+    "mhw": 2,
     "dhw": 0.0,
-    "sstMax": 29.88
+    "sstMax": 29.89
    },
-   "status": "Bleaching Watch now; moderate marine heatwave in progress."
+   "status": "Bleaching Watch now; strong marine heatwave in progress."
   },
   {
    "id": "S",
    "name": "Addu",
    "now": {
-    "date": "2026-11-26",
+    "date": "2026-11-27",
     "level": 1,
-    "sst": 29.87,
-    "anom": 1.39,
-    "hs": 0.5,
+    "sst": 29.94,
+    "anom": 1.45,
+    "hs": 0.53,
     "dhw": 0.2,
     "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 30.07,
-    "trend7": 0.64
+    "sstMax": 30.11,
+    "trend7": 0.62
    },
    "peak": {
     "level": 1,
     "date": null,
     "mhw": 2,
     "dhw": 0.2,
-    "sstMax": 30.07
+    "sstMax": 30.11
    },
    "status": "Bleaching Watch now (heat stress 0.2 \u00b0C-weeks); strong marine heatwave in progress."
   }
@@ -489,11 +489,10 @@
   "mhwPeak": 2,
   "affected": [
    "Addu",
-   "Alif Alif",
-   "Alif Dhaal",
    "Baa",
    "Dhaalu",
    "Faafu",
+   "Fuvahmulah",
    "Gaafu Alif",
    "Gaafu Dhaalu",
    "Haa Alif",
@@ -507,10 +506,11 @@
    "Shaviyani",
    "Thaa",
    "Vaavu",
-   "Fuvahmulah"
+   "Alif Alif",
+   "Alif Dhaal"
   ],
-  "headline": "Marine heatwave conditions for Addu, Alif Alif, Alif Dhaal, Baa, Dhaalu and others."
+  "headline": "Marine heatwave conditions for Addu, Baa, Dhaalu, Faafu, Fuvahmulah and others."
  },
- "issued": "2026-11-28T06:10:05Z",
+ "issued": "2026-11-29T17:05:56Z",
  "demo": false
 }
