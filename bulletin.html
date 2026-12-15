@@ -27,57 +27,6 @@
  @media print { .bl-card { -webkit-print-color-adjust:exact; print-color-adjust:exact; } .lv,.sw { -webkit-print-color-adjust:exact; print-color-adjust:exact; } .doc-wrap table { font-size:11px; } .doc-wrap h1 { font-size:28px; } }
  @media (max-width:700px) { .bl-head { grid-template-columns:1fr; } .bl-meta { text-align:left; } .hide-sm { display:none; } }
 </style>
-
-<style>@media print{.ath-mbtn,.ath-home,.ath-panel,.ath-pin{display:none!important}}</style>
-<style id="atholhu-suite-css">
-/* ===== atholhu. suite layer: shared palette, tool menu, credits ===== */
-:root{--ath-tool:#ff3d6e;--ath-navy:#061638}
-.bar:before{background:linear-gradient(90deg,#04112a 0%,#0d3b7a 38%,var(--ath-tool) 100%)!important}
-.brand-stop{color:var(--ath-tool)!important}
-.ath-home{font:800 15px/1 'Manrope','DM Sans',system-ui,sans-serif;letter-spacing:-.06em;text-decoration:none;color:var(--ink,#0b1c3a);padding:7px 10px;border-radius:9px;white-space:nowrap}
-.ath-home i{font-style:normal;color:#19c3c9}
-.ath-home:hover{background:var(--sea-soft,#e4edfa)}
-.ath-mbtn{display:inline-flex!important;align-items:center;gap:7px;width:auto!important;min-width:0;padding:0 11px!important;flex:none;white-space:nowrap;font:800 14px/1 'Manrope','DM Sans',system-ui,sans-serif;letter-spacing:-.05em;color:var(--ink,#0b1c3a)}
-.ath-mbtn i{font-style:normal;color:#19c3c9}
-.site-header .ath-mbtn{color:inherit;border-color:rgba(255,255,255,.25)}
-.ath-wrap{display:inline-flex;align-items:center;gap:6px;flex:none}
-.site-header .ath-mbtn{border:0!important;background:none!important;box-shadow:none!important;height:auto!important}
-.site-header .ath-mbtn svg{fill:currentColor!important}
-#runInfo.run{min-width:112px}
-.ib.ath-mbtn{flex:0 0 auto!important;max-width:none!important}
-.ib.ath-mbtn.ath-compact{flex:0 0 39px!important}
-.ath-mbtn.ath-compact{width:39px!important;padding:0!important;justify-content:center}
-.ath-mbtn.ath-compact span{display:none}
-.ath-mbtn svg{width:15px;height:15px;fill:currentColor;stroke:none}
-.ath-panel{position:fixed;z-index:100000;top:70px;right:12px;width:min(420px,calc(100vw - 24px));max-height:calc(100vh - 90px);overflow:auto;background:var(--panel,#fff);color:var(--ink,#0b1c3a);border:1px solid var(--line,#d9e2ee);border-radius:18px;box-shadow:0 24px 60px rgba(4,16,48,.28);padding:16px;font:400 14px/1.45 'DM Sans',system-ui,sans-serif}
-.ath-panel[hidden]{display:none}
-.ath-ph{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.ath-ph a.logo{font:800 22px/1 'Manrope',system-ui,sans-serif;letter-spacing:-.07em;color:var(--ink,#0b1c3a);text-decoration:none}
-.ath-ph a.logo i{font-style:normal;color:#19c3c9}
-.ath-ph a.find{margin-left:auto;font-weight:700;font-size:13px;color:#fff;background:#0b1c3a;border-radius:999px;padding:7px 12px;text-decoration:none}
-.ath-ph button{border:0;background:none;font-size:20px;line-height:1;color:var(--ink3,#7b8ba6);cursor:pointer;padding:4px}
-.ath-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.ath-grid a{display:flex;gap:9px;align-items:flex-start;padding:9px;border-radius:11px;text-decoration:none;color:inherit;border:1px solid transparent}
-.ath-grid a:hover{background:var(--raise,#f3f6fb);border-color:var(--line,#d9e2ee)}
-.ath-grid a[aria-current]{background:var(--raise,#f3f6fb);border-color:var(--c)}
-.ath-grid i{flex:none;width:12px;height:12px;border-radius:3px;background:var(--c);margin-top:3px}
-.ath-grid b{display:block;font:800 13.5px/1.15 'Manrope',system-ui,sans-serif;letter-spacing:-.04em;word-break:break-word}
-.ath-grid span{display:block;font-size:12px;color:var(--ink3,#7b8ba6)}
-.ath-grid em{font-style:normal;font-size:10.5px;font-weight:700;color:var(--c)}
-.ath-pf{margin-top:12px;padding-top:12px;border-top:1px solid var(--line,#d9e2ee);font-size:12.5px;color:var(--ink2,#46597b)}
-.ath-pf a{color:inherit;font-weight:600}
-.ath-logos{display:flex;gap:8px;margin-top:10px}
-.ath-logos a{display:flex;align-items:center;justify-content:center;height:40px;width:52px;background:#fff;border:1px solid var(--line,#d9e2ee);border-radius:6px;padding:3px 5px;font-size:8px;color:#0b1d38;text-decoration:none;text-align:center;font-weight:600}
-.ath-logos a.wide{width:104px}
-.ath-logos img{width:100%;height:100%;object-fit:contain}
-.ath-logos img[hidden]+span{display:block}.ath-logos span{display:none}
-.ath-pin{position:fixed;z-index:99999;left:14px;bottom:14px;display:flex;align-items:center;gap:8px;background:#0b1c3a;color:#fff;border-radius:999px;padding:8px 8px 8px 14px;font:600 13px 'DM Sans',system-ui,sans-serif;box-shadow:0 10px 26px rgba(4,16,48,.35)}
-.ath-pin button{border:0;background:rgba(255,255,255,.16);color:#fff;border-radius:999px;width:24px;height:24px;cursor:pointer}
-.ath-pin i{width:9px;height:9px;border-radius:50%;background:#ff3d6e;box-shadow:0 0 0 3px rgba(255,61,110,.3)}
-.leaflet-tooltip.ath-tip{background:#0b1c3a;color:#fff;border:0;font-weight:700;border-radius:8px;box-shadow:0 6px 14px rgba(4,16,48,.3)}
-.leaflet-tooltip.ath-tip:before{border-top-color:#0b1c3a}
-@media (max-width:760px){.ath-home{display:none}.ath-mbtn span{display:none}.ath-panel{top:auto;bottom:10px;right:10px}}
-</style>
 </head>
 <body class="doc">
 <header class="bar noprint">
@@ -126,64 +75,9 @@
     [3, 'Heat stress of 4 °C-weeks or more. Significant bleaching likely; document bleaching and report to MMRI.'],
     [4, 'Heat stress of 8 °C-weeks or more. Severe bleaching and significant mortality likely.']].map(function (r) { return '<tr><td>' + lv(LVL, r[0]) + '</td><td>' + r[1] + '</td></tr>'; }).join('') +
     '<tr><td>' + lv(MHW, 1) + '</td><td>Marine heatwave: 5+ days above the 1991–2020 90th percentile. Categories rise from moderate to strong, severe and extreme.</td></tr></tbody></table>';
-  h += '<p style="font-size:13px;color:var(--ink2);margin-top:18px">Sources: NOAA Coral Reef Watch CoralTemp v3.1 (5 km satellite SST, HotSpot, DHW); ' + (M.fcSource || 'no forecast this run') + '. Atoll level = level reached by at least 10% of the atoll area. Experimental research product (atholhu.); not an official warning. For official advice contact the Maldives Marine Research Institute and the Maldives Meteorological Service.</p>';
+  h += '<p style="font-size:13px;color:var(--ink2);margin-top:18px">Sources: NOAA Coral Reef Watch CoralTemp v3.1 (5 km satellite SST, HotSpot, DHW); ' + (M.fcSource || 'no forecast this run') + '. Atoll level = level reached by at least 10% of the atoll area. Experimental product of the Research Development Office, The Maldives National University; not an official warning. For official advice contact the Maldives Marine Research Institute and the Maldives Meteorological Service.</p>';
   h += '<div class="tools-row noprint"><button class="btn primary" onclick="window.print()">Print or save as PDF</button><a class="btn" href="warnings.json" download>Download warnings.json</a><a class="btn" href="./#t=warn">Warnings on the map</a></div>';
   el.innerHTML = h;
-})();
-</script>
-
-<script id="atholhu-suite-js">
-/* ===== atholhu. suite layer: tool menu, credits and deep links (?lat=&lon=&island=&z=) ===== */
-(function(){
- var HUB="https://zubba02.github.io/atholhu/", ME="hoonu", CFG={}, TOOLS=[{"id": "raalhu", "n": "raalhu", "l": "Waves", "c": "#1e7bff", "u": "https://zubba02.github.io/raalhu-web/"}, {"id": "storm", "n": "raalhu storm", "l": "Storm surge", "c": "#7b4dff", "u": "https://zubba02.github.io/raalhu-web/storm.html"}, {"id": "vai", "n": "vai", "l": "Rain, wind & haze", "c": "#00a9cc", "u": "https://zubba02.github.io/vai-web/"}, {"id": "hoonu", "n": "hoonu", "l": "Coral heat stress", "c": "#ff3d6e", "u": "https://zubba02.github.io/hoonu-web/"}, {"id": "vodun", "n": "vodun", "l": "Shoreline change", "c": "#f2a20c", "u": "https://zubba02.github.io/vodun-web/"}, {"id": "funmin", "n": "funmin", "l": "Seabed in 3D", "c": "#10b99a", "u": "https://zubba02.github.io/funmin-web/"}, {"id": "lonugandu_ufulun", "n": "lonugandu_ufulun", "l": "Sea-level rise", "c": "#3f51e8", "u": "https://zubba02.github.io/lonugandu_ufulun-web/"}, {"id": "fehikan", "n": "fehikan", "l": "Vegetation", "c": "#3fae49", "u": "https://zubba02.github.io/fehikan-web/"}, {"id": "kureege_moosun", "n": "kureege_moosun", "l": "Past climate", "c": "#c0352b", "u": "https://zubba02.github.io/kureege_moosun-web/"}, {"id": "musthaqbalge_moosun", "n": "musthaqbalge_moosun", "l": "Future climate", "c": "#be185d", "u": "https://zubba02.github.io/musthaqbalge_moosun-web/"}, {"id": "gudun", "n": "gudun", "l": "Earthquakes & tsunami", "c": "#475569", "u": "https://zubba02.github.io/gudun-web/"}, {"id": "rei_ali", "n": "rei_ali", "l": "Night lights", "c": "#3b2f8f", "u": "https://zubba02.github.io/rei_ali-web/"}];
- function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
- function build(){
-  var bar=document.querySelector('header.bar, header.site-header, .bar');
-  var end=bar&&(bar.querySelector('.bar-end')||bar);
-  var btn=document.createElement('button'); btn.className='ib ath-mbtn'; btn.type='button';
-  btn.setAttribute('aria-haspopup','true'); btn.setAttribute('aria-expanded','false');
-  btn.innerHTML='<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.5"/><rect x="9" y="1" width="6" height="6" rx="1.5"/><rect x="1" y="9" width="6" height="6" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/></svg><span>atholhu<i>.</i></span>'; btn.title='All atholhu. tools'; if(CFG.compact){ btn.classList.add('ath-compact'); btn.setAttribute('aria-label','atholhu. tools'); }
-  var panel=document.createElement('div'); panel.className='ath-panel'; panel.hidden=true; panel.setAttribute('role','dialog'); panel.setAttribute('aria-label','atholhu. tools');
-  panel.innerHTML='<div class="ath-ph"><a class="logo" href="'+HUB+'">atholhu<i>.</i></a><a class="find" href="'+HUB+'?find=1">Find your island</a><button type="button" aria-label="Close">×</button></div>'+
-   '<div class="ath-grid">'+TOOLS.map(function(t){return '<a href="'+t.u+'" style="--c:'+t.c+'"'+(t.id===ME?' aria-current="page"':'')+'><i></i><span><b>'+esc(t.n)+'.</b><span>'+esc(t.l)+'</span>'+(t.id===ME?'<em>You are here</em>':'')+'</span></a>'}).join('')+'</div>'+
-   '<div class="ath-pf">Part of <a href="'+HUB+'">atholhu.</a>, free forecasts and maps for every Maldivian atoll. It continues the <a href="https://i-hex.github.io/" target="_blank" rel="noopener">I-Hex Island Health Explorer</a> (2021); see the <a href="'+HUB+'?ihex=1">acknowledgements</a>. Contact <a href="mailto:shuaib.rasheed@mnu.edu.mv">shuaib.rasheed@mnu.edu.mv</a>. Research products for guidance only; for official warnings follow the Maldives Meteorological Service and NDMA.'+
-   '<div class="ath-logos"><a class="wide" href="https://www.imperial.ac.uk/" target="_blank" rel="noopener" aria-label="Imperial College London"><img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Imperial_College_London_new_logo.png" alt="Imperial College London" referrerpolicy="no-referrer" onerror="this.hidden=true"><span>Imperial College London</span></a><a href="https://ndma.gov.mv/" target="_blank" rel="noopener" aria-label="National Disaster Management Authority"><img src="https://ndma.gov.mv/storage/uploads/M9qaD9Yy/omytbajd.png" alt="NDMA" referrerpolicy="no-referrer" onerror="this.hidden=true"><span>NDMA</span></a></div></div>';
-  document.body.appendChild(panel);
-  var theme=document.querySelector('#themeBtn');
-  if(theme&&theme.parentNode){ var w=document.createElement('span'); w.className='ath-wrap'; theme.parentNode.insertBefore(w,theme); w.appendChild(btn); w.appendChild(theme); }
-  else if(end){ end.insertBefore(btn,end.firstChild); }
-  else { btn.style.cssText='position:fixed;top:10px;right:10px;z-index:100000'; document.body.appendChild(btn); }
-  function place(){ var r=btn.getBoundingClientRect(); if(innerWidth>760) panel.style.top=Math.round(r.bottom+8)+'px'; }
-  function open(v){ panel.hidden=!v; btn.setAttribute('aria-expanded',String(v)); if(v) place(); }
-  btn.addEventListener('click',function(e){ e.stopPropagation(); open(panel.hidden); });
-  panel.querySelector('.ath-ph button').addEventListener('click',function(){ open(false); });
-  document.addEventListener('click',function(e){ if(!panel.hidden&&!panel.contains(e.target)&&e.target!==btn) open(false); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape') open(false); });
- }
- function deepLink(){
-  var q=new URLSearchParams(location.search), lat=parseFloat(q.get('lat')), lon=parseFloat(q.get('lon'));
-  if(!isFinite(lat)||!isFinite(lon)) return;
-  var name=q.get('island')||'', z=parseFloat(q.get('z'))||CFG.zoom||11, t0=Date.now();
-  var pin=document.createElement('div'); pin.className='ath-pin'; pin.innerHTML='<i></i><span>'+esc(name||(lat.toFixed(3)+', '+lon.toFixed(3)))+'</span><button type="button" aria-label="Dismiss">×</button>';
-  pin.querySelector('button').onclick=function(){ pin.remove(); };
-  document.body.appendChild(pin);
-  (function wait(){
-   var maps=(window.__athMaps||[]).filter(function(m){ return m._container&&m._container.offsetWidth>0; });
-   if(!maps.length){ if(Date.now()-t0<25000) return setTimeout(wait,300); }
-   else setTimeout(function(){
-    var m=maps[0]; try{
-     m.setView([lat,lon],z,{animate:false});
-     window.L.circleMarker([lat,lon],{radius:8,color:'#fff',weight:2.5,fillColor:'#ff3d6e',fillOpacity:1}).addTo(m)
-      .bindTooltip(esc(name||'Your place'),{permanent:true,direction:'top',offset:[0,-8],className:'ath-tip'});
-     if(CFG.click){ var ll=window.L.latLng(lat,lon); m.fire('click',{latlng:ll,layerPoint:m.latLngToLayerPoint(ll),containerPoint:m.latLngToContainerPoint(ll)}); }
-    }catch(e){}
-    if(typeof window.ATHOLHU_onDeepLink==='function') try{ window.ATHOLHU_onDeepLink(lat,lon,name); }catch(e){}
-   }, CFG.delay||1200);
-   if(!maps.length&&typeof window.ATHOLHU_onDeepLink==='function') try{ window.ATHOLHU_onDeepLink(lat,lon,name); }catch(e){}
-  })();
- }
- if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',function(){build();}); else build();
- if(document.readyState==='complete') deepLink(); else addEventListener('load',deepLink);
 })();
 </script>
 </body>
