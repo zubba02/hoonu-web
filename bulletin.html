@@ -23,6 +23,9 @@
  .bl table td small { display:block; color:var(--ink2); font-size:11.5px; margin-top:2px; }
  .bl .lv { color:var(--ci); background:var(--cb); }
  .bl .tools-row { display:flex; gap:10px; margin-top:18px; flex-wrap:wrap; }
+ .bl-org { display:flex; align-items:center; gap:14px; margin-top:22px; padding-top:16px; border-top:1px solid var(--line); font-weight:700; font-size:14px; }
+ .bl-org img { width:84px; height:auto; background:#fff; border-radius:10px; padding:4px; border:1px solid var(--line); }
+ .bl-org small { font-weight:500; color:var(--ink2); font-size:12px; }
  .demo-note { background:#e8eefc; color:#1f3570; border-radius:12px; padding:12px 16px; margin-top:18px; font-size:14px; }
  @media print { .bl-card { -webkit-print-color-adjust:exact; print-color-adjust:exact; } .lv,.sw { -webkit-print-color-adjust:exact; print-color-adjust:exact; } .doc-wrap table { font-size:11px; } .doc-wrap h1 { font-size:28px; } }
  @media (max-width:700px) { .bl-head { grid-template-columns:1fr; } .bl-meta { text-align:left; } .hide-sm { display:none; } }
@@ -76,6 +79,7 @@
     [4, 'Heat stress of 8 °C-weeks or more. Severe bleaching and significant mortality likely.']].map(function (r) { return '<tr><td>' + lv(LVL, r[0]) + '</td><td>' + r[1] + '</td></tr>'; }).join('') +
     '<tr><td>' + lv(MHW, 1) + '</td><td>Marine heatwave: 5+ days above the 1991–2020 90th percentile. Categories rise from moderate to strong, severe and extreme.</td></tr></tbody></table>';
   h += '<p style="font-size:13px;color:var(--ink2);margin-top:18px">Sources: NOAA Coral Reef Watch CoralTemp v3.1 (5 km satellite SST, HotSpot, DHW); ' + (M.fcSource || 'no forecast this run') + '. Atoll level = level reached by at least 10% of the atoll area. Experimental product of the Research Development Office, The Maldives National University; not an official warning. For official advice contact the Maldives Marine Research Institute and the Maldives Meteorological Service.</p>';
+  h += '<div class="bl-org"><img src="img/coral-atoll-research.png" alt="Coral Atoll Research"><span>Coral Atoll Research<br><small>Science for Resilient Reefs &amp; Islands · Research Development Office, The Maldives National University</small></span></div>';
   h += '<div class="tools-row noprint"><button class="btn primary" onclick="window.print()">Print or save as PDF</button><a class="btn" href="warnings.json" download>Download warnings.json</a><a class="btn" href="./#t=warn">Warnings on the map</a></div>';
   el.innerHTML = h;
 })();
