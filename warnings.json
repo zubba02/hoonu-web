@@ -1,24 +1,24 @@
 {
- "lastObs": "2026-12-30",
+ "lastObs": "2026-12-31",
  "atolls": [
   {
    "id": "HA",
    "name": "Haa Alif",
    "now": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "level": 0,
-    "sst": 29.26,
-    "anom": 0.96,
-    "hs": -0.56,
+    "sst": 29.35,
+    "anom": 1.07,
+    "hs": -0.47,
     "dhw": 0.0,
     "mhw": 1,
     "mhwFrac": 1.0,
-    "sstMax": 29.33,
-    "trend7": -0.1
+    "sstMax": 29.41,
+    "trend7": 0.12
    },
    "fc": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
      "sst": null,
@@ -27,47 +27,38 @@
      "hs": null
     },
     {
-     "date": "2027-01-01",
-     "level": 1,
-     "mhw": 3,
-     "sst": 29.83,
-     "anom": 1.56,
-     "dhw": 0.0,
-     "hs": 0.15
-    },
-    {
      "date": "2027-01-02",
      "level": 1,
      "mhw": 3,
-     "sst": 29.82,
-     "anom": 1.56,
+     "sst": 29.84,
+     "anom": 1.58,
      "dhw": 0.0,
-     "hs": 0.11
+     "hs": 0.13
     },
     {
      "date": "2027-01-03",
      "level": 1,
      "mhw": 3,
-     "sst": 29.81,
-     "anom": 1.57,
+     "sst": 29.83,
+     "anom": 1.58,
      "dhw": 0.0,
-     "hs": 0.11
+     "hs": 0.14
     },
     {
      "date": "2027-01-04",
      "level": 1,
      "mhw": 3,
-     "sst": 29.83,
-     "anom": 1.59,
+     "sst": 29.85,
+     "anom": 1.61,
      "dhw": 0.0,
-     "hs": 0.1
+     "hs": 0.14
     },
     {
      "date": "2027-01-05",
      "level": 1,
      "mhw": 3,
-     "sst": 29.76,
-     "anom": 1.53,
+     "sst": 29.77,
+     "anom": 1.55,
      "dhw": 0.0,
      "hs": 0.06
     },
@@ -75,17 +66,17 @@
      "date": "2027-01-06",
      "level": 1,
      "mhw": 2,
-     "sst": 29.68,
-     "anom": 1.46,
+     "sst": 29.71,
+     "anom": 1.5,
      "dhw": 0.0,
-     "hs": -0.02
+     "hs": 0.01
     },
     {
      "date": "2027-01-07",
      "level": 1,
      "mhw": 2,
-     "sst": 29.58,
-     "anom": 1.36,
+     "sst": 29.61,
+     "anom": 1.4,
      "dhw": 0.0,
      "hs": -0.09
     },
@@ -93,48 +84,57 @@
      "date": "2027-01-08",
      "level": 1,
      "mhw": 2,
-     "sst": 29.62,
-     "anom": 1.41,
+     "sst": 29.59,
+     "anom": 1.38,
      "dhw": 0.0,
-     "hs": -0.09
+     "hs": -0.12
     },
     {
      "date": "2027-01-09",
      "level": 1,
-     "mhw": 3,
-     "sst": 29.69,
-     "anom": 1.49,
+     "mhw": 2,
+     "sst": 29.54,
+     "anom": 1.34,
      "dhw": 0.0,
-     "hs": -0.01
+     "hs": -0.18
+    },
+    {
+     "date": "2027-01-10",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.61,
+     "anom": 1.42,
+     "dhw": 0.0,
+     "hs": -0.13
     }
    ],
    "peak": {
     "level": 1,
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "mhw": 3,
     "dhw": 0,
-    "sstMax": 29.83
+    "sstMax": 29.85
    },
-   "status": "No stress now; forecast to reach Bleaching Watch by 1 Jan; moderate marine heatwave in progress, forecast to become severe."
+   "status": "No stress now; forecast to reach Bleaching Watch by 2 Jan; moderate marine heatwave in progress, forecast to become severe."
   },
   {
    "id": "HDh",
    "name": "Haa Dhaalu",
    "now": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "level": 0,
-    "sst": 29.2,
-    "anom": 0.94,
-    "hs": -0.55,
+    "sst": 29.33,
+    "anom": 1.08,
+    "hs": -0.4,
     "dhw": 0.0,
-    "mhw": 1,
+    "mhw": 2,
     "mhwFrac": 1.0,
-    "sstMax": 29.24,
-    "trend7": -0.08
+    "sstMax": 29.4,
+    "trend7": 0.19
    },
    "fc": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
      "sst": null,
@@ -143,694 +143,114 @@
      "hs": null
     },
     {
-     "date": "2027-01-01",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.58,
-     "anom": 1.34,
-     "dhw": 0.0,
-     "hs": 0.03
-    },
-    {
      "date": "2027-01-02",
      "level": 1,
      "mhw": 2,
-     "sst": 29.54,
-     "anom": 1.32,
+     "sst": 29.57,
+     "anom": 1.35,
      "dhw": 0.0,
-     "hs": -0.07
+     "hs": -0.05
     },
     {
      "date": "2027-01-03",
      "level": 1,
      "mhw": 2,
-     "sst": 29.49,
-     "anom": 1.27,
+     "sst": 29.51,
+     "anom": 1.29,
      "dhw": 0.0,
-     "hs": -0.17
+     "hs": -0.15
     },
     {
      "date": "2027-01-04",
      "level": 1,
      "mhw": 2,
-     "sst": 29.53,
-     "anom": 1.33,
+     "sst": 29.57,
+     "anom": 1.37,
      "dhw": 0.0,
-     "hs": -0.19
+     "hs": -0.14
     },
     {
      "date": "2027-01-05",
      "level": 1,
      "mhw": 2,
-     "sst": 29.48,
-     "anom": 1.28,
+     "sst": 29.51,
+     "anom": 1.32,
      "dhw": 0.0,
-     "hs": -0.2
+     "hs": -0.16
     },
     {
      "date": "2027-01-06",
      "level": 1,
      "mhw": 2,
-     "sst": 29.28,
-     "anom": 1.1,
+     "sst": 29.33,
+     "anom": 1.14,
      "dhw": 0.0,
-     "hs": -0.3
+     "hs": -0.25
     },
     {
      "date": "2027-01-07",
      "level": 1,
      "mhw": 2,
-     "sst": 29.11,
-     "anom": 0.93,
+     "sst": 29.17,
+     "anom": 1.0,
      "dhw": 0.0,
-     "hs": -0.45
+     "hs": -0.37
     },
     {
      "date": "2027-01-08",
-     "level": 0,
+     "level": 1,
      "mhw": 2,
-     "sst": 29.05,
-     "anom": 0.88,
+     "sst": 29.08,
+     "anom": 0.92,
      "dhw": 0.0,
-     "hs": -0.5
+     "hs": -0.48
     },
     {
      "date": "2027-01-09",
      "level": 0,
      "mhw": 2,
-     "sst": 29.14,
-     "anom": 0.98,
+     "sst": 29.07,
+     "anom": 0.91,
      "dhw": 0.0,
-     "hs": -0.43
+     "hs": -0.58
+    },
+    {
+     "date": "2027-01-10",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.1,
+     "anom": 0.95,
+     "dhw": 0.0,
+     "hs": -0.57
     }
    ],
    "peak": {
     "level": 1,
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "mhw": 2,
     "dhw": 0,
-    "sstMax": 29.58
+    "sstMax": 29.57
    },
-   "status": "No stress now; forecast to reach Bleaching Watch by 1 Jan; moderate marine heatwave in progress, forecast to become strong."
+   "status": "No stress now; forecast to reach Bleaching Watch by 2 Jan; strong marine heatwave in progress."
   },
   {
    "id": "Sh",
    "name": "Shaviyani",
    "now": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "level": 0,
-    "sst": 29.02,
-    "anom": 0.78,
-    "hs": -0.71,
+    "sst": 29.32,
+    "anom": 1.1,
+    "hs": -0.39,
     "dhw": 0.0,
-    "mhw": 1,
+    "mhw": 2,
     "mhwFrac": 0.85,
-    "sstMax": 29.11,
-    "trend7": -0.23
-   },
-   "fc": [
-    {
-     "date": "2026-12-31",
-     "level": 0,
-     "mhw": 0,
-     "sst": null,
-     "anom": null,
-     "dhw": 0.0,
-     "hs": null
-    },
-    {
-     "date": "2027-01-01",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.25,
-     "anom": 1.04,
-     "dhw": 0.0,
-     "hs": -0.29
-    },
-    {
-     "date": "2027-01-02",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.26,
-     "anom": 1.06,
-     "dhw": 0.0,
-     "hs": -0.37
-    },
-    {
-     "date": "2027-01-03",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.35,
-     "anom": 1.17,
-     "dhw": 0.0,
-     "hs": -0.33
-    },
-    {
-     "date": "2027-01-04",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.36,
-     "anom": 1.19,
-     "dhw": 0.0,
-     "hs": -0.28
-    },
-    {
-     "date": "2027-01-05",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.17,
-     "anom": 1.0,
-     "dhw": 0.0,
-     "hs": -0.46
-    },
-    {
-     "date": "2027-01-06",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.96,
-     "anom": 0.81,
-     "dhw": 0.0,
-     "hs": -0.61
-    },
-    {
-     "date": "2027-01-07",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.94,
-     "anom": 0.79,
-     "dhw": 0.0,
-     "hs": -0.68
-    },
-    {
-     "date": "2027-01-08",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.91,
-     "anom": 0.77,
-     "dhw": 0.0,
-     "hs": -0.7
-    },
-    {
-     "date": "2027-01-09",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.85,
-     "anom": 0.72,
-     "dhw": 0.0,
-     "hs": -0.66
-    }
-   ],
-   "peak": {
-    "level": 0,
-    "date": "2027-01-01",
-    "mhw": 2,
-    "dhw": 0,
-    "sstMax": 29.36
-   },
-   "status": "No stress now; moderate marine heatwave in progress, forecast to become strong."
-  },
-  {
-   "id": "N",
-   "name": "Noonu",
-   "now": {
-    "date": "2026-12-30",
-    "level": 0,
-    "sst": 29.05,
-    "anom": 0.84,
-    "hs": -0.73,
-    "dhw": 0.0,
-    "mhw": 1,
-    "mhwFrac": 0.82,
-    "sstMax": 29.18,
-    "trend7": 0.02
-   },
-   "fc": [
-    {
-     "date": "2026-12-31",
-     "level": 0,
-     "mhw": 0,
-     "sst": null,
-     "anom": null,
-     "dhw": 0.0,
-     "hs": null
-    },
-    {
-     "date": "2027-01-01",
-     "level": 1,
-     "mhw": 3,
-     "sst": 29.24,
-     "anom": 1.06,
-     "dhw": 0.0,
-     "hs": -0.12
-    },
-    {
-     "date": "2027-01-02",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.3,
-     "anom": 1.13,
-     "dhw": 0.0,
-     "hs": -0.27
-    },
-    {
-     "date": "2027-01-03",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.38,
-     "anom": 1.21,
-     "dhw": 0.0,
-     "hs": -0.31
-    },
-    {
-     "date": "2027-01-04",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.3,
-     "anom": 1.14,
-     "dhw": 0.0,
-     "hs": -0.32
-    },
-    {
-     "date": "2027-01-05",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.11,
-     "anom": 0.97,
-     "dhw": 0.0,
-     "hs": -0.48
-    },
-    {
-     "date": "2027-01-06",
-     "level": 1,
-     "mhw": 1,
-     "sst": 28.96,
-     "anom": 0.82,
-     "dhw": 0.0,
-     "hs": -0.69
-    },
-    {
-     "date": "2027-01-07",
-     "level": 1,
-     "mhw": 1,
-     "sst": 28.92,
-     "anom": 0.79,
-     "dhw": 0.0,
-     "hs": -0.7
-    },
-    {
-     "date": "2027-01-08",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.86,
-     "anom": 0.73,
-     "dhw": 0.0,
-     "hs": -0.69
-    },
-    {
-     "date": "2027-01-09",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.71,
-     "anom": 0.59,
-     "dhw": 0.0,
-     "hs": -0.63
-    }
-   ],
-   "peak": {
-    "level": 1,
-    "date": "2027-01-01",
-    "mhw": 3,
-    "dhw": 0,
-    "sstMax": 29.38
-   },
-   "status": "No stress now; forecast to reach Bleaching Watch by 1 Jan; moderate marine heatwave in progress, forecast to become severe."
-  },
-  {
-   "id": "R",
-   "name": "Raa",
-   "now": {
-    "date": "2026-12-30",
-    "level": 0,
-    "sst": 29.02,
-    "anom": 0.8,
-    "hs": -0.63,
-    "dhw": 0.0,
-    "mhw": 1,
-    "mhwFrac": 0.82,
-    "sstMax": 29.13,
-    "trend7": -0.01
-   },
-   "fc": [
-    {
-     "date": "2026-12-31",
-     "level": 0,
-     "mhw": 0,
-     "sst": null,
-     "anom": null,
-     "dhw": 0.0,
-     "hs": null
-    },
-    {
-     "date": "2027-01-01",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.18,
-     "anom": 0.99,
-     "dhw": 0.0,
-     "hs": -0.14
-    },
-    {
-     "date": "2027-01-02",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.06,
-     "anom": 0.88,
-     "dhw": 0.0,
-     "hs": -0.37
-    },
-    {
-     "date": "2027-01-03",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.12,
-     "anom": 0.95,
-     "dhw": 0.0,
-     "hs": -0.35
-    },
-    {
-     "date": "2027-01-04",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.2,
-     "anom": 1.03,
-     "dhw": 0.0,
-     "hs": -0.39
-    },
-    {
-     "date": "2027-01-05",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.17,
-     "anom": 1.01,
-     "dhw": 0.0,
-     "hs": -0.46
-    },
-    {
-     "date": "2027-01-06",
-     "level": 1,
-     "mhw": 1,
-     "sst": 29.08,
-     "anom": 0.93,
-     "dhw": 0.0,
-     "hs": -0.56
-    },
-    {
-     "date": "2027-01-07",
-     "level": 1,
-     "mhw": 1,
-     "sst": 29.03,
-     "anom": 0.89,
-     "dhw": 0.0,
-     "hs": -0.55
-    },
-    {
-     "date": "2027-01-08",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.09,
-     "anom": 0.95,
-     "dhw": 0.0,
-     "hs": -0.53
-    },
-    {
-     "date": "2027-01-09",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.09,
-     "anom": 0.95,
-     "dhw": 0.0,
-     "hs": -0.55
-    }
-   ],
-   "peak": {
-    "level": 1,
-    "date": "2027-01-01",
-    "mhw": 2,
-    "dhw": 0,
-    "sstMax": 29.2
-   },
-   "status": "No stress now; forecast to reach Bleaching Watch by 1 Jan; moderate marine heatwave in progress, forecast to become strong."
-  },
-  {
-   "id": "B",
-   "name": "Baa",
-   "now": {
-    "date": "2026-12-30",
-    "level": 0,
-    "sst": 28.94,
-    "anom": 0.72,
-    "hs": -0.7,
-    "dhw": 0.0,
-    "mhw": 1,
-    "mhwFrac": 0.19,
-    "sstMax": 29.02,
-    "trend7": 0.1
-   },
-   "fc": [
-    {
-     "date": "2026-12-31",
-     "level": 0,
-     "mhw": 0,
-     "sst": null,
-     "anom": null,
-     "dhw": 0.0,
-     "hs": null
-    },
-    {
-     "date": "2027-01-01",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.0,
-     "anom": 0.81,
-     "dhw": 0.0,
-     "hs": -0.39
-    },
-    {
-     "date": "2027-01-02",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.13,
-     "anom": 0.95,
-     "dhw": 0.0,
-     "hs": -0.34
-    },
-    {
-     "date": "2027-01-03",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.18,
-     "anom": 1.01,
-     "dhw": 0.0,
-     "hs": -0.21
-    },
-    {
-     "date": "2027-01-04",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.17,
-     "anom": 1.01,
-     "dhw": 0.0,
-     "hs": -0.45
-    },
-    {
-     "date": "2027-01-05",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.12,
-     "anom": 0.97,
-     "dhw": 0.0,
-     "hs": -0.53
-    },
-    {
-     "date": "2027-01-06",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.06,
-     "anom": 0.91,
-     "dhw": 0.0,
-     "hs": -0.5
-    },
-    {
-     "date": "2027-01-07",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.02,
-     "anom": 0.88,
-     "dhw": 0.0,
-     "hs": -0.55
-    },
-    {
-     "date": "2027-01-08",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.01,
-     "anom": 0.88,
-     "dhw": 0.0,
-     "hs": -0.41
-    },
-    {
-     "date": "2027-01-09",
-     "level": 0,
-     "mhw": 2,
-     "sst": 28.94,
-     "anom": 0.81,
-     "dhw": 0.0,
-     "hs": -0.35
-    }
-   ],
-   "peak": {
-    "level": 0,
-    "date": "2027-01-02",
-    "mhw": 2,
-    "dhw": 0,
-    "sstMax": 29.18
-   },
-   "status": "No stress now; moderate marine heatwave in progress, forecast to become strong."
-  },
-  {
-   "id": "Lh",
-   "name": "Lhaviyani",
-   "now": {
-    "date": "2026-12-30",
-    "level": 0,
-    "sst": 29.16,
-    "anom": 0.94,
-    "hs": -0.58,
-    "dhw": 0.0,
-    "mhw": 1,
-    "mhwFrac": 0.57,
-    "sstMax": 29.28,
-    "trend7": 0.26
-   },
-   "fc": [
-    {
-     "date": "2026-12-31",
-     "level": 0,
-     "mhw": 0,
-     "sst": null,
-     "anom": null,
-     "dhw": 0.0,
-     "hs": null
-    },
-    {
-     "date": "2027-01-01",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.19,
-     "anom": 0.99,
-     "dhw": 0.0,
-     "hs": -0.42
-    },
-    {
-     "date": "2027-01-02",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.23,
-     "anom": 1.04,
-     "dhw": 0.0,
-     "hs": -0.44
-    },
-    {
-     "date": "2027-01-03",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.25,
-     "anom": 1.08,
-     "dhw": 0.0,
-     "hs": -0.47
-    },
-    {
-     "date": "2027-01-04",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.22,
-     "anom": 1.06,
-     "dhw": 0.0,
-     "hs": -0.44
-    },
-    {
-     "date": "2027-01-05",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.05,
-     "anom": 0.9,
-     "dhw": 0.0,
-     "hs": -0.52
-    },
-    {
-     "date": "2027-01-06",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.91,
-     "anom": 0.76,
-     "dhw": 0.0,
-     "hs": -0.68
-    },
-    {
-     "date": "2027-01-07",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.84,
-     "anom": 0.7,
-     "dhw": 0.0,
-     "hs": -0.77
-    },
-    {
-     "date": "2027-01-08",
-     "level": 0,
-     "mhw": 2,
-     "sst": 28.74,
-     "anom": 0.6,
-     "dhw": 0.0,
-     "hs": -0.77
-    },
-    {
-     "date": "2027-01-09",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.58,
-     "anom": 0.45,
-     "dhw": 0.0,
-     "hs": -0.94
-    }
-   ],
-   "peak": {
-    "level": 0,
-    "date": "2027-01-01",
-    "mhw": 2,
-    "dhw": 0,
-    "sstMax": 29.25
-   },
-   "status": "No stress now; moderate marine heatwave in progress, forecast to become strong."
-  },
-  {
-   "id": "K",
-   "name": "Kaafu (Mal\u00e9)",
-   "now": {
-    "date": "2026-12-30",
-    "level": 0,
-    "sst": 28.96,
-    "anom": 0.75,
-    "hs": -0.65,
-    "dhw": 0.0,
-    "mhw": 0,
-    "mhwFrac": 0.0,
-    "sstMax": 29.13,
+    "sstMax": 29.39,
     "trend7": 0.3
    },
    "fc": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
      "sst": null,
@@ -839,431 +259,83 @@
      "hs": null
     },
     {
-     "date": "2027-01-01",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.97,
-     "anom": 0.78,
-     "dhw": 0.0,
-     "hs": -0.4
-    },
-    {
      "date": "2027-01-02",
      "level": 0,
-     "mhw": 1,
-     "sst": 28.83,
-     "anom": 0.64,
-     "dhw": 0.0,
-     "hs": -0.56
-    },
-    {
-     "date": "2027-01-03",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.82,
-     "anom": 0.65,
-     "dhw": 0.0,
-     "hs": -0.63
-    },
-    {
-     "date": "2027-01-04",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.84,
-     "anom": 0.67,
-     "dhw": 0.0,
-     "hs": -0.57
-    },
-    {
-     "date": "2027-01-05",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.88,
-     "anom": 0.72,
-     "dhw": 0.0,
-     "hs": -0.63
-    },
-    {
-     "date": "2027-01-06",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.89,
-     "anom": 0.74,
-     "dhw": 0.0,
-     "hs": -0.64
-    },
-    {
-     "date": "2027-01-07",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.94,
-     "anom": 0.8,
-     "dhw": 0.0,
-     "hs": -0.63
-    },
-    {
-     "date": "2027-01-08",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.0,
-     "anom": 0.87,
-     "dhw": 0.0,
-     "hs": -0.54
-    },
-    {
-     "date": "2027-01-09",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.95,
-     "anom": 0.81,
-     "dhw": 0.0,
-     "hs": -0.45
-    }
-   ],
-   "peak": {
-    "level": 0,
-    "date": "2027-01-01",
-    "mhw": 1,
-    "dhw": 0,
-    "sstMax": 29.0
-   },
-   "status": "No stress now; moderate marine heatwave forecast."
-  },
-  {
-   "id": "AA",
-   "name": "Alif Alif",
-   "now": {
-    "date": "2026-12-30",
-    "level": 0,
-    "sst": 28.76,
-    "anom": 0.56,
-    "hs": -0.78,
-    "dhw": 0.3,
-    "mhw": 0,
-    "mhwFrac": 0.0,
-    "sstMax": 28.89,
-    "trend7": 0.07
-   },
-   "fc": [
-    {
-     "date": "2026-12-31",
-     "level": 0,
-     "mhw": 0,
-     "sst": null,
-     "anom": null,
-     "dhw": 0.1,
-     "hs": null
-    },
-    {
-     "date": "2027-01-01",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.2,
-     "anom": 1.02,
-     "dhw": 0.1,
-     "hs": -0.2
-    },
-    {
-     "date": "2027-01-02",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.01,
-     "anom": 0.84,
-     "dhw": 0.1,
-     "hs": -0.5
-    },
-    {
-     "date": "2027-01-03",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.93,
-     "anom": 0.78,
-     "dhw": 0.1,
-     "hs": -0.58
-    },
-    {
-     "date": "2027-01-04",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.88,
-     "anom": 0.74,
-     "dhw": 0.1,
-     "hs": -0.62
-    },
-    {
-     "date": "2027-01-05",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.91,
-     "anom": 0.78,
-     "dhw": 0.1,
-     "hs": -0.63
-    },
-    {
-     "date": "2027-01-06",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.89,
-     "anom": 0.77,
-     "dhw": 0.0,
-     "hs": -0.64
-    },
-    {
-     "date": "2027-01-07",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.0,
-     "anom": 0.89,
-     "dhw": 0.0,
-     "hs": -0.53
-    },
-    {
-     "date": "2027-01-08",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.07,
-     "anom": 0.97,
+     "mhw": 2,
+     "sst": 29.29,
+     "anom": 1.09,
      "dhw": 0.0,
      "hs": -0.35
     },
     {
-     "date": "2027-01-09",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.09,
-     "anom": 1.0,
-     "dhw": 0.0,
-     "hs": -0.23
-    }
-   ],
-   "peak": {
-    "level": 0,
-    "date": "2027-01-09",
-    "mhw": 2,
-    "dhw": 0.3,
-    "sstMax": 29.2
-   },
-   "status": "No stress now (heat stress 0.3 \u00b0C-weeks); strong marine heatwave forecast."
-  },
-  {
-   "id": "ADh",
-   "name": "Alif Dhaal",
-   "now": {
-    "date": "2026-12-30",
-    "level": 0,
-    "sst": 28.89,
-    "anom": 0.7,
-    "hs": -0.51,
-    "dhw": 0.0,
-    "mhw": 0,
-    "mhwFrac": 0.0,
-    "sstMax": 29.09,
-    "trend7": 0.15
-   },
-   "fc": [
-    {
-     "date": "2026-12-31",
-     "level": 0,
-     "mhw": 0,
-     "sst": null,
-     "anom": null,
-     "dhw": 0.0,
-     "hs": null
-    },
-    {
-     "date": "2027-01-01",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.22,
-     "anom": 1.05,
-     "dhw": 0.0,
-     "hs": -0.09
-    },
-    {
-     "date": "2027-01-02",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.99,
-     "anom": 0.83,
-     "dhw": 0.0,
-     "hs": -0.45
-    },
-    {
      "date": "2027-01-03",
      "level": 0,
-     "mhw": 1,
-     "sst": 28.94,
-     "anom": 0.79,
+     "mhw": 2,
+     "sst": 29.38,
+     "anom": 1.2,
      "dhw": 0.0,
-     "hs": -0.5
+     "hs": -0.27
     },
     {
      "date": "2027-01-04",
      "level": 0,
+     "mhw": 2,
+     "sst": 29.44,
+     "anom": 1.27,
+     "dhw": 0.0,
+     "hs": -0.19
+    },
+    {
+     "date": "2027-01-05",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.23,
+     "anom": 1.06,
+     "dhw": 0.0,
+     "hs": -0.34
+    },
+    {
+     "date": "2027-01-06",
+     "level": 0,
      "mhw": 1,
-     "sst": 28.92,
-     "anom": 0.78,
+     "sst": 29.02,
+     "anom": 0.86,
      "dhw": 0.0,
      "hs": -0.53
     },
     {
-     "date": "2027-01-05",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.89,
-     "anom": 0.76,
-     "dhw": 0.0,
-     "hs": -0.58
-    },
-    {
-     "date": "2027-01-06",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.83,
-     "anom": 0.71,
-     "dhw": 0.0,
-     "hs": -0.65
-    },
-    {
      "date": "2027-01-07",
      "level": 0,
      "mhw": 1,
-     "sst": 29.01,
+     "sst": 29.03,
+     "anom": 0.88,
+     "dhw": 0.0,
+     "hs": -0.55
+    },
+    {
+     "date": "2027-01-08",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.04,
      "anom": 0.9,
-     "dhw": 0.0,
-     "hs": -0.48
-    },
-    {
-     "date": "2027-01-08",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.15,
-     "anom": 1.04,
-     "dhw": 0.0,
-     "hs": -0.32
-    },
-    {
-     "date": "2027-01-09",
-     "level": 0,
-     "mhw": 2,
-     "sst": 29.18,
-     "anom": 1.08,
-     "dhw": 0.0,
-     "hs": -0.22
-    }
-   ],
-   "peak": {
-    "level": 0,
-    "date": "2027-01-09",
-    "mhw": 2,
-    "dhw": 0,
-    "sstMax": 29.22
-   },
-   "status": "No stress now; strong marine heatwave forecast."
-  },
-  {
-   "id": "V",
-   "name": "Vaavu",
-   "now": {
-    "date": "2026-12-30",
-    "level": 0,
-    "sst": 28.97,
-    "anom": 0.7,
-    "hs": -0.63,
-    "dhw": 0.0,
-    "mhw": 0,
-    "mhwFrac": 0.0,
-    "sstMax": 29.06,
-    "trend7": 0.11
-   },
-   "fc": [
-    {
-     "date": "2026-12-31",
-     "level": 0,
-     "mhw": 0,
-     "sst": null,
-     "anom": null,
-     "dhw": 0.0,
-     "hs": null
-    },
-    {
-     "date": "2027-01-01",
-     "level": 0,
-     "mhw": 0,
-     "sst": 28.85,
-     "anom": 0.6,
-     "dhw": 0.0,
-     "hs": -0.73
-    },
-    {
-     "date": "2027-01-02",
-     "level": 0,
-     "mhw": 0,
-     "sst": 28.78,
-     "anom": 0.54,
-     "dhw": 0.0,
-     "hs": -0.8
-    },
-    {
-     "date": "2027-01-03",
-     "level": 0,
-     "mhw": 0,
-     "sst": 28.8,
-     "anom": 0.56,
-     "dhw": 0.0,
-     "hs": -0.74
-    },
-    {
-     "date": "2027-01-04",
-     "level": 0,
-     "mhw": 0,
-     "sst": 28.75,
-     "anom": 0.52,
-     "dhw": 0.0,
-     "hs": -0.82
-    },
-    {
-     "date": "2027-01-05",
-     "level": 0,
-     "mhw": 0,
-     "sst": 28.75,
-     "anom": 0.54,
-     "dhw": 0.0,
-     "hs": -0.81
-    },
-    {
-     "date": "2027-01-06",
-     "level": 0,
-     "mhw": 0,
-     "sst": 28.72,
-     "anom": 0.51,
-     "dhw": 0.0,
-     "hs": -0.85
-    },
-    {
-     "date": "2027-01-07",
-     "level": 0,
-     "mhw": 0,
-     "sst": 28.88,
-     "anom": 0.68,
-     "dhw": 0.0,
-     "hs": -0.63
-    },
-    {
-     "date": "2027-01-08",
-     "level": 0,
-     "mhw": 0,
-     "sst": 28.95,
-     "anom": 0.75,
      "dhw": 0.0,
      "hs": -0.55
     },
     {
      "date": "2027-01-09",
      "level": 0,
-     "mhw": 0,
-     "sst": 29.03,
-     "anom": 0.84,
+     "mhw": 2,
+     "sst": 28.98,
+     "anom": 0.85,
+     "dhw": 0.0,
+     "hs": -0.51
+    },
+    {
+     "date": "2027-01-10",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.88,
+     "anom": 0.75,
      "dhw": 0.0,
      "hs": -0.54
     }
@@ -1271,30 +343,30 @@
    "peak": {
     "level": 0,
     "date": null,
-    "mhw": 0,
+    "mhw": 2,
     "dhw": 0,
-    "sstMax": 29.03
+    "sstMax": 29.44
    },
-   "status": "No stress now."
+   "status": "No stress now; strong marine heatwave in progress."
   },
   {
-   "id": "M",
-   "name": "Meemu",
+   "id": "N",
+   "name": "Noonu",
    "now": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "level": 0,
-    "sst": 29.08,
-    "anom": 0.78,
-    "hs": -0.41,
+    "sst": 29.22,
+    "anom": 1.02,
+    "hs": -0.49,
     "dhw": 0.0,
-    "mhw": 1,
-    "mhwFrac": 0.3,
-    "sstMax": 29.22,
-    "trend7": -0.04
+    "mhw": 2,
+    "mhwFrac": 0.95,
+    "sstMax": 29.45,
+    "trend7": 0.26
    },
    "fc": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
      "sst": null,
@@ -1303,114 +375,346 @@
      "hs": null
     },
     {
+     "date": "2027-01-02",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.33,
+     "anom": 1.15,
+     "dhw": 0.0,
+     "hs": -0.23
+    },
+    {
+     "date": "2027-01-03",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.41,
+     "anom": 1.24,
+     "dhw": 0.0,
+     "hs": -0.21
+    },
+    {
+     "date": "2027-01-04",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.36,
+     "anom": 1.21,
+     "dhw": 0.0,
+     "hs": -0.18
+    },
+    {
+     "date": "2027-01-05",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.19,
+     "anom": 1.05,
+     "dhw": 0.0,
+     "hs": -0.34
+    },
+    {
+     "date": "2027-01-06",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.03,
+     "anom": 0.9,
+     "dhw": 0.0,
+     "hs": -0.54
+    },
+    {
+     "date": "2027-01-07",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.04,
+     "anom": 0.91,
+     "dhw": 0.0,
+     "hs": -0.48
+    },
+    {
+     "date": "2027-01-08",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.03,
+     "anom": 0.91,
+     "dhw": 0.0,
+     "hs": -0.41
+    },
+    {
+     "date": "2027-01-09",
+     "level": 0,
+     "mhw": 2,
+     "sst": 28.87,
+     "anom": 0.75,
+     "dhw": 0.0,
+     "hs": -0.36
+    },
+    {
+     "date": "2027-01-10",
+     "level": 0,
+     "mhw": 2,
+     "sst": 28.81,
+     "anom": 0.69,
+     "dhw": 0.0,
+     "hs": -0.39
+    }
+   ],
+   "peak": {
+    "level": 1,
+    "date": "2027-01-02",
+    "mhw": 2,
+    "dhw": 0,
+    "sstMax": 29.41
+   },
+   "status": "No stress now; forecast to reach Bleaching Watch by 2 Jan; strong marine heatwave in progress."
+  },
+  {
+   "id": "R",
+   "name": "Raa",
+   "now": {
+    "date": "2026-12-31",
+    "level": 0,
+    "sst": 29.16,
+    "anom": 0.95,
+    "hs": -0.5,
+    "dhw": 0.0,
+    "mhw": 1,
+    "mhwFrac": 1.0,
+    "sstMax": 29.3,
+    "trend7": 0.21
+   },
+   "fc": [
+    {
      "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
-     "sst": 28.9,
-     "anom": 0.61,
+     "sst": null,
+     "anom": null,
      "dhw": 0.0,
-     "hs": -0.58
+     "hs": null
     },
     {
      "date": "2027-01-02",
      "level": 0,
-     "mhw": 0,
-     "sst": 28.76,
-     "anom": 0.48,
+     "mhw": 2,
+     "sst": 29.06,
+     "anom": 0.87,
      "dhw": 0.0,
-     "hs": -0.76
+     "hs": -0.4
     },
     {
      "date": "2027-01-03",
      "level": 0,
-     "mhw": 0,
-     "sst": 28.77,
-     "anom": 0.49,
+     "mhw": 2,
+     "sst": 29.15,
+     "anom": 0.97,
      "dhw": 0.0,
-     "hs": -0.79
+     "hs": -0.35
     },
     {
      "date": "2027-01-04",
      "level": 0,
-     "mhw": 0,
-     "sst": 28.8,
-     "anom": 0.53,
+     "mhw": 2,
+     "sst": 29.26,
+     "anom": 1.09,
      "dhw": 0.0,
-     "hs": -0.79
+     "hs": -0.39
     },
     {
      "date": "2027-01-05",
      "level": 0,
-     "mhw": 1,
-     "sst": 28.82,
-     "anom": 0.56,
+     "mhw": 2,
+     "sst": 29.24,
+     "anom": 1.08,
      "dhw": 0.0,
-     "hs": -0.7
+     "hs": -0.41
     },
     {
      "date": "2027-01-06",
      "level": 0,
-     "mhw": 1,
-     "sst": 28.76,
-     "anom": 0.51,
+     "mhw": 2,
+     "sst": 29.15,
+     "anom": 1.0,
      "dhw": 0.0,
-     "hs": -0.76
+     "hs": -0.52
+    },
+    {
+     "date": "2027-01-07",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.14,
+     "anom": 0.99,
+     "dhw": 0.0,
+     "hs": -0.49
+    },
+    {
+     "date": "2027-01-08",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.2,
+     "anom": 1.06,
+     "dhw": 0.0,
+     "hs": -0.47
+    },
+    {
+     "date": "2027-01-09",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.22,
+     "anom": 1.09,
+     "dhw": 0.0,
+     "hs": -0.37
+    },
+    {
+     "date": "2027-01-10",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.03,
+     "anom": 0.9,
+     "dhw": 0.0,
+     "hs": -0.41
+    }
+   ],
+   "peak": {
+    "level": 0,
+    "date": "2027-01-02",
+    "mhw": 2,
+    "dhw": 0,
+    "sstMax": 29.26
+   },
+   "status": "No stress now; moderate marine heatwave in progress, forecast to become strong."
+  },
+  {
+   "id": "B",
+   "name": "Baa",
+   "now": {
+    "date": "2026-12-31",
+    "level": 0,
+    "sst": 29.1,
+    "anom": 0.89,
+    "hs": -0.49,
+    "dhw": 0.0,
+    "mhw": 1,
+    "mhwFrac": 0.34,
+    "sstMax": 29.3,
+    "trend7": 0.37
+   },
+   "fc": [
+    {
+     "date": "2027-01-01",
+     "level": 0,
+     "mhw": 0,
+     "sst": null,
+     "anom": null,
+     "dhw": 0.0,
+     "hs": null
+    },
+    {
+     "date": "2027-01-02",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.16,
+     "anom": 0.98,
+     "dhw": 0.0,
+     "hs": -0.34
+    },
+    {
+     "date": "2027-01-03",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.2,
+     "anom": 1.03,
+     "dhw": 0.0,
+     "hs": -0.25
+    },
+    {
+     "date": "2027-01-04",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.17,
+     "anom": 1.0,
+     "dhw": 0.0,
+     "hs": -0.43
+    },
+    {
+     "date": "2027-01-05",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.17,
+     "anom": 1.02,
+     "dhw": 0.0,
+     "hs": -0.47
+    },
+    {
+     "date": "2027-01-06",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.13,
+     "anom": 0.98,
+     "dhw": 0.0,
+     "hs": -0.48
     },
     {
      "date": "2027-01-07",
      "level": 0,
      "mhw": 1,
-     "sst": 28.98,
-     "anom": 0.74,
+     "sst": 29.08,
+     "anom": 0.94,
      "dhw": 0.0,
      "hs": -0.54
     },
     {
      "date": "2027-01-08",
      "level": 0,
-     "mhw": 1,
-     "sst": 29.11,
-     "anom": 0.87,
+     "mhw": 2,
+     "sst": 29.06,
+     "anom": 0.92,
      "dhw": 0.0,
-     "hs": -0.29
+     "hs": -0.44
     },
     {
      "date": "2027-01-09",
      "level": 0,
      "mhw": 2,
-     "sst": 29.12,
-     "anom": 0.88,
+     "sst": 29.02,
+     "anom": 0.89,
      "dhw": 0.0,
-     "hs": -0.12
+     "hs": -0.34
+    },
+    {
+     "date": "2027-01-10",
+     "level": 0,
+     "mhw": 2,
+     "sst": 28.82,
+     "anom": 0.7,
+     "dhw": 0.0,
+     "hs": -0.37
     }
    ],
    "peak": {
     "level": 0,
-    "date": "2027-01-09",
+    "date": "2027-01-02",
     "mhw": 2,
     "dhw": 0,
-    "sstMax": 29.12
+    "sstMax": 29.2
    },
    "status": "No stress now; moderate marine heatwave in progress, forecast to become strong."
   },
   {
-   "id": "F",
-   "name": "Faafu",
+   "id": "Lh",
+   "name": "Lhaviyani",
    "now": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "level": 0,
-    "sst": 28.95,
-    "anom": 0.72,
-    "hs": -0.55,
+    "sst": 29.28,
+    "anom": 1.08,
+    "hs": -0.47,
     "dhw": 0.0,
-    "mhw": 0,
-    "mhwFrac": 0.0,
-    "sstMax": 28.98,
-    "trend7": -0.04
+    "mhw": 2,
+    "mhwFrac": 0.86,
+    "sstMax": 29.48,
+    "trend7": 0.4
    },
    "fc": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
      "sst": null,
@@ -1419,47 +723,38 @@
      "hs": null
     },
     {
-     "date": "2027-01-01",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.16,
-     "anom": 0.96,
-     "dhw": 0.0,
-     "hs": -0.17
-    },
-    {
      "date": "2027-01-02",
      "level": 0,
-     "mhw": 1,
-     "sst": 28.95,
-     "anom": 0.76,
+     "mhw": 2,
+     "sst": 29.23,
+     "anom": 1.05,
      "dhw": 0.0,
      "hs": -0.43
     },
     {
      "date": "2027-01-03",
      "level": 0,
-     "mhw": 1,
-     "sst": 28.9,
-     "anom": 0.72,
-     "dhw": 0.0,
-     "hs": -0.48
-    },
-    {
-     "date": "2027-01-04",
-     "level": 0,
-     "mhw": 1,
-     "sst": 28.93,
-     "anom": 0.76,
+     "mhw": 2,
+     "sst": 29.25,
+     "anom": 1.08,
      "dhw": 0.0,
      "hs": -0.47
     },
     {
+     "date": "2027-01-04",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.24,
+     "anom": 1.08,
+     "dhw": 0.0,
+     "hs": -0.45
+    },
+    {
      "date": "2027-01-05",
      "level": 0,
-     "mhw": 1,
-     "sst": 28.9,
-     "anom": 0.74,
+     "mhw": 2,
+     "sst": 29.12,
+     "anom": 0.96,
      "dhw": 0.0,
      "hs": -0.5
     },
@@ -1467,8 +762,124 @@
      "date": "2027-01-06",
      "level": 0,
      "mhw": 1,
-     "sst": 28.84,
-     "anom": 0.69,
+     "sst": 28.99,
+     "anom": 0.84,
+     "dhw": 0.0,
+     "hs": -0.68
+    },
+    {
+     "date": "2027-01-07",
+     "level": 0,
+     "mhw": 2,
+     "sst": 28.95,
+     "anom": 0.8,
+     "dhw": 0.0,
+     "hs": -0.63
+    },
+    {
+     "date": "2027-01-08",
+     "level": 0,
+     "mhw": 2,
+     "sst": 28.76,
+     "anom": 0.62,
+     "dhw": 0.0,
+     "hs": -0.73
+    },
+    {
+     "date": "2027-01-09",
+     "level": 0,
+     "mhw": 2,
+     "sst": 28.66,
+     "anom": 0.53,
+     "dhw": 0.0,
+     "hs": -0.79
+    },
+    {
+     "date": "2027-01-10",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.64,
+     "anom": 0.51,
+     "dhw": 0.0,
+     "hs": -0.92
+    }
+   ],
+   "peak": {
+    "level": 0,
+    "date": null,
+    "mhw": 2,
+    "dhw": 0,
+    "sstMax": 29.28
+   },
+   "status": "No stress now; strong marine heatwave in progress."
+  },
+  {
+   "id": "K",
+   "name": "Kaafu (Mal\u00e9)",
+   "now": {
+    "date": "2026-12-31",
+    "level": 0,
+    "sst": 29.08,
+    "anom": 0.88,
+    "hs": -0.48,
+    "dhw": 0.0,
+    "mhw": 0,
+    "mhwFrac": 0.02,
+    "sstMax": 29.43,
+    "trend7": 0.38
+   },
+   "fc": [
+    {
+     "date": "2027-01-01",
+     "level": 0,
+     "mhw": 0,
+     "sst": null,
+     "anom": null,
+     "dhw": 0.0,
+     "hs": null
+    },
+    {
+     "date": "2027-01-02",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.9,
+     "anom": 0.72,
+     "dhw": 0.0,
+     "hs": -0.46
+    },
+    {
+     "date": "2027-01-03",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.83,
+     "anom": 0.66,
+     "dhw": 0.0,
+     "hs": -0.57
+    },
+    {
+     "date": "2027-01-04",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.81,
+     "anom": 0.65,
+     "dhw": 0.0,
+     "hs": -0.64
+    },
+    {
+     "date": "2027-01-05",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.85,
+     "anom": 0.7,
+     "dhw": 0.0,
+     "hs": -0.61
+    },
+    {
+     "date": "2027-01-06",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.89,
+     "anom": 0.74,
      "dhw": 0.0,
      "hs": -0.6
     },
@@ -1479,54 +890,179 @@
      "sst": 29.03,
      "anom": 0.89,
      "dhw": 0.0,
-     "hs": -0.45
+     "hs": -0.51
     },
     {
      "date": "2027-01-08",
      "level": 0,
-     "mhw": 1,
-     "sst": 29.2,
-     "anom": 1.06,
+     "mhw": 2,
+     "sst": 29.08,
+     "anom": 0.95,
      "dhw": 0.0,
-     "hs": -0.24
+     "hs": -0.42
     },
     {
      "date": "2027-01-09",
      "level": 0,
      "mhw": 2,
-     "sst": 29.25,
-     "anom": 1.12,
+     "sst": 29.12,
+     "anom": 0.98,
+     "dhw": 0.0,
+     "hs": -0.26
+    },
+    {
+     "date": "2027-01-10",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.01,
+     "anom": 0.89,
+     "dhw": 0.0,
+     "hs": -0.19
+    }
+   ],
+   "peak": {
+    "level": 0,
+    "date": "2027-01-08",
+    "mhw": 2,
+    "dhw": 0,
+    "sstMax": 29.12
+   },
+   "status": "No stress now; strong marine heatwave forecast."
+  },
+  {
+   "id": "AA",
+   "name": "Alif Alif",
+   "now": {
+    "date": "2026-12-31",
+    "level": 0,
+    "sst": 28.93,
+    "anom": 0.74,
+    "hs": -0.62,
+    "dhw": 0.2,
+    "mhw": 0,
+    "mhwFrac": 0.0,
+    "sstMax": 28.99,
+    "trend7": 0.32
+   },
+   "fc": [
+    {
+     "date": "2027-01-01",
+     "level": 0,
+     "mhw": 0,
+     "sst": null,
+     "anom": null,
+     "dhw": 0.1,
+     "hs": null
+    },
+    {
+     "date": "2027-01-02",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.11,
+     "anom": 0.94,
+     "dhw": 0.1,
+     "hs": -0.4
+    },
+    {
+     "date": "2027-01-03",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.02,
+     "anom": 0.86,
+     "dhw": 0.1,
+     "hs": -0.5
+    },
+    {
+     "date": "2027-01-04",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.92,
+     "anom": 0.78,
+     "dhw": 0.1,
+     "hs": -0.6
+    },
+    {
+     "date": "2027-01-05",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.91,
+     "anom": 0.78,
+     "dhw": 0.1,
+     "hs": -0.62
+    },
+    {
+     "date": "2027-01-06",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.91,
+     "anom": 0.79,
+     "dhw": 0.0,
+     "hs": -0.61
+    },
+    {
+     "date": "2027-01-07",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.99,
+     "anom": 0.88,
+     "dhw": 0.0,
+     "hs": -0.52
+    },
+    {
+     "date": "2027-01-08",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.12,
+     "anom": 1.02,
+     "dhw": 0.0,
+     "hs": -0.28
+    },
+    {
+     "date": "2027-01-09",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.2,
+     "anom": 1.1,
      "dhw": 0.0,
      "hs": -0.14
+    },
+    {
+     "date": "2027-01-10",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.18,
+     "anom": 1.1,
+     "dhw": 0.0,
+     "hs": -0.09
     }
    ],
    "peak": {
     "level": 0,
     "date": "2027-01-09",
     "mhw": 2,
-    "dhw": 0,
-    "sstMax": 29.25
+    "dhw": 0.2,
+    "sstMax": 29.2
    },
-   "status": "No stress now; strong marine heatwave forecast."
+   "status": "No stress now (heat stress 0.2 \u00b0C-weeks); strong marine heatwave forecast."
   },
   {
-   "id": "Dh",
-   "name": "Dhaalu",
+   "id": "ADh",
+   "name": "Alif Dhaal",
    "now": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "level": 0,
-    "sst": 28.99,
-    "anom": 0.72,
-    "hs": -0.5,
+    "sst": 28.93,
+    "anom": 0.75,
+    "hs": -0.57,
     "dhw": 0.0,
-    "mhw": 1,
-    "mhwFrac": 0.42,
-    "sstMax": 29.07,
-    "trend7": -0.16
+    "mhw": 0,
+    "mhwFrac": 0.0,
+    "sstMax": 28.98,
+    "trend7": 0.24
    },
    "fc": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
      "sst": null,
@@ -1535,22 +1071,477 @@
      "hs": null
     },
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "level": 0,
      "mhw": 1,
-     "sst": 28.99,
-     "anom": 0.74,
+     "sst": 29.1,
+     "anom": 0.94,
      "dhw": 0.0,
-     "hs": -0.34
+     "hs": -0.33
+    },
+    {
+     "date": "2027-01-03",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.98,
+     "anom": 0.83,
+     "dhw": 0.0,
+     "hs": -0.49
+    },
+    {
+     "date": "2027-01-04",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.93,
+     "anom": 0.79,
+     "dhw": 0.0,
+     "hs": -0.54
+    },
+    {
+     "date": "2027-01-05",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.84,
+     "anom": 0.71,
+     "dhw": 0.0,
+     "hs": -0.62
+    },
+    {
+     "date": "2027-01-06",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.82,
+     "anom": 0.7,
+     "dhw": 0.0,
+     "hs": -0.66
+    },
+    {
+     "date": "2027-01-07",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.97,
+     "anom": 0.86,
+     "dhw": 0.0,
+     "hs": -0.51
+    },
+    {
+     "date": "2027-01-08",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.22,
+     "anom": 1.12,
+     "dhw": 0.0,
+     "hs": -0.24
+    },
+    {
+     "date": "2027-01-09",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.3,
+     "anom": 1.2,
+     "dhw": 0.0,
+     "hs": -0.1
+    },
+    {
+     "date": "2027-01-10",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.35,
+     "anom": 1.26,
+     "dhw": 0.0,
+     "hs": 0.06
+    }
+   ],
+   "peak": {
+    "level": 1,
+    "date": "2027-01-10",
+    "mhw": 2,
+    "dhw": 0,
+    "sstMax": 29.35
+   },
+   "status": "No stress now; forecast to reach Bleaching Watch by 10 Jan; strong marine heatwave forecast."
+  },
+  {
+   "id": "V",
+   "name": "Vaavu",
+   "now": {
+    "date": "2026-12-31",
+    "level": 0,
+    "sst": 28.95,
+    "anom": 0.69,
+    "hs": -0.63,
+    "dhw": 0.0,
+    "mhw": 0,
+    "mhwFrac": 0.0,
+    "sstMax": 29.06,
+    "trend7": 0.09
+   },
+   "fc": [
+    {
+     "date": "2027-01-01",
+     "level": 0,
+     "mhw": 0,
+     "sst": null,
+     "anom": null,
+     "dhw": 0.0,
+     "hs": null
+    },
+    {
+     "date": "2027-01-02",
+     "level": 0,
+     "mhw": 0,
+     "sst": 28.81,
+     "anom": 0.57,
+     "dhw": 0.0,
+     "hs": -0.76
+    },
+    {
+     "date": "2027-01-03",
+     "level": 0,
+     "mhw": 0,
+     "sst": 28.76,
+     "anom": 0.52,
+     "dhw": 0.0,
+     "hs": -0.77
+    },
+    {
+     "date": "2027-01-04",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.78,
+     "anom": 0.55,
+     "dhw": 0.0,
+     "hs": -0.79
+    },
+    {
+     "date": "2027-01-05",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.76,
+     "anom": 0.54,
+     "dhw": 0.0,
+     "hs": -0.81
+    },
+    {
+     "date": "2027-01-06",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.73,
+     "anom": 0.52,
+     "dhw": 0.0,
+     "hs": -0.83
+    },
+    {
+     "date": "2027-01-07",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.91,
+     "anom": 0.71,
+     "dhw": 0.0,
+     "hs": -0.57
+    },
+    {
+     "date": "2027-01-08",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.03,
+     "anom": 0.84,
+     "dhw": 0.0,
+     "hs": -0.33
+    },
+    {
+     "date": "2027-01-09",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.1,
+     "anom": 0.91,
+     "dhw": 0.0,
+     "hs": -0.43
+    },
+    {
+     "date": "2027-01-10",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.07,
+     "anom": 0.88,
+     "dhw": 0.0,
+     "hs": -0.4
+    }
+   ],
+   "peak": {
+    "level": 0,
+    "date": "2027-01-04",
+    "mhw": 1,
+    "dhw": 0,
+    "sstMax": 29.1
+   },
+   "status": "No stress now; moderate marine heatwave forecast."
+  },
+  {
+   "id": "M",
+   "name": "Meemu",
+   "now": {
+    "date": "2026-12-31",
+    "level": 0,
+    "sst": 29.02,
+    "anom": 0.73,
+    "hs": -0.52,
+    "dhw": 0.0,
+    "mhw": 1,
+    "mhwFrac": 0.52,
+    "sstMax": 29.11,
+    "trend7": -0.07
+   },
+   "fc": [
+    {
+     "date": "2027-01-01",
+     "level": 0,
+     "mhw": 0,
+     "sst": null,
+     "anom": null,
+     "dhw": 0.0,
+     "hs": null
+    },
+    {
+     "date": "2027-01-02",
+     "level": 0,
+     "mhw": 0,
+     "sst": 28.8,
+     "anom": 0.52,
+     "dhw": 0.0,
+     "hs": -0.72
+    },
+    {
+     "date": "2027-01-03",
+     "level": 0,
+     "mhw": 0,
+     "sst": 28.75,
+     "anom": 0.48,
+     "dhw": 0.0,
+     "hs": -0.78
+    },
+    {
+     "date": "2027-01-04",
+     "level": 0,
+     "mhw": 0,
+     "sst": 28.8,
+     "anom": 0.54,
+     "dhw": 0.0,
+     "hs": -0.77
+    },
+    {
+     "date": "2027-01-05",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.85,
+     "anom": 0.59,
+     "dhw": 0.0,
+     "hs": -0.71
+    },
+    {
+     "date": "2027-01-06",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.83,
+     "anom": 0.58,
+     "dhw": 0.0,
+     "hs": -0.65
+    },
+    {
+     "date": "2027-01-07",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.07,
+     "anom": 0.82,
+     "dhw": 0.0,
+     "hs": -0.39
+    },
+    {
+     "date": "2027-01-08",
+     "level": 0,
+     "mhw": 2,
+     "sst": 29.34,
+     "anom": 1.1,
+     "dhw": 0.0,
+     "hs": -0.04
+    },
+    {
+     "date": "2027-01-09",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.32,
+     "anom": 1.09,
+     "dhw": 0.0,
+     "hs": 0.13
+    },
+    {
+     "date": "2027-01-10",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.28,
+     "anom": 1.05,
+     "dhw": 0.0,
+     "hs": 0.19
+    }
+   ],
+   "peak": {
+    "level": 1,
+    "date": "2027-01-09",
+    "mhw": 2,
+    "dhw": 0,
+    "sstMax": 29.34
+   },
+   "status": "No stress now; forecast to reach Bleaching Watch by 9 Jan; moderate marine heatwave in progress, forecast to become strong."
+  },
+  {
+   "id": "F",
+   "name": "Faafu",
+   "now": {
+    "date": "2026-12-31",
+    "level": 0,
+    "sst": 28.89,
+    "anom": 0.68,
+    "hs": -0.6,
+    "dhw": 0.0,
+    "mhw": 0,
+    "mhwFrac": 0.0,
+    "sstMax": 28.93,
+    "trend7": -0.03
+   },
+   "fc": [
+    {
+     "date": "2027-01-01",
+     "level": 0,
+     "mhw": 0,
+     "sst": null,
+     "anom": null,
+     "dhw": 0.0,
+     "hs": null
     },
     {
      "date": "2027-01-02",
      "level": 0,
      "mhw": 1,
-     "sst": 28.85,
-     "anom": 0.61,
+     "sst": 29.04,
+     "anom": 0.85,
      "dhw": 0.0,
-     "hs": -0.52
+     "hs": -0.37
+    },
+    {
+     "date": "2027-01-03",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.87,
+     "anom": 0.69,
+     "dhw": 0.0,
+     "hs": -0.55
+    },
+    {
+     "date": "2027-01-04",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.91,
+     "anom": 0.74,
+     "dhw": 0.0,
+     "hs": -0.54
+    },
+    {
+     "date": "2027-01-05",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.91,
+     "anom": 0.75,
+     "dhw": 0.0,
+     "hs": -0.5
+    },
+    {
+     "date": "2027-01-06",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.89,
+     "anom": 0.74,
+     "dhw": 0.0,
+     "hs": -0.58
+    },
+    {
+     "date": "2027-01-07",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.05,
+     "anom": 0.91,
+     "dhw": 0.0,
+     "hs": -0.44
+    },
+    {
+     "date": "2027-01-08",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.32,
+     "anom": 1.19,
+     "dhw": 0.0,
+     "hs": -0.14
+    },
+    {
+     "date": "2027-01-09",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.38,
+     "anom": 1.25,
+     "dhw": 0.0,
+     "hs": 0.02
+    },
+    {
+     "date": "2027-01-10",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.41,
+     "anom": 1.29,
+     "dhw": 0.0,
+     "hs": 0.04
+    }
+   ],
+   "peak": {
+    "level": 1,
+    "date": "2027-01-09",
+    "mhw": 2,
+    "dhw": 0,
+    "sstMax": 29.41
+   },
+   "status": "No stress now; forecast to reach Bleaching Watch by 9 Jan; strong marine heatwave forecast."
+  },
+  {
+   "id": "Dh",
+   "name": "Dhaalu",
+   "now": {
+    "date": "2026-12-31",
+    "level": 0,
+    "sst": 28.96,
+    "anom": 0.7,
+    "hs": -0.53,
+    "dhw": 0.0,
+    "mhw": 1,
+    "mhwFrac": 0.6,
+    "sstMax": 29.02,
+    "trend7": -0.08
+   },
+   "fc": [
+    {
+     "date": "2027-01-01",
+     "level": 0,
+     "mhw": 0,
+     "sst": null,
+     "anom": null,
+     "dhw": 0.0,
+     "hs": null
+    },
+    {
+     "date": "2027-01-02",
+     "level": 0,
+     "mhw": 1,
+     "sst": 28.92,
+     "anom": 0.68,
+     "dhw": 0.0,
+     "hs": -0.47
     },
     {
      "date": "2027-01-03",
@@ -1565,84 +1556,93 @@
      "date": "2027-01-04",
      "level": 0,
      "mhw": 1,
-     "sst": 28.85,
-     "anom": 0.63,
+     "sst": 28.87,
+     "anom": 0.65,
      "dhw": 0.0,
-     "hs": -0.6
+     "hs": -0.61
     },
     {
      "date": "2027-01-05",
      "level": 0,
      "mhw": 1,
-     "sst": 28.89,
-     "anom": 0.68,
+     "sst": 28.93,
+     "anom": 0.72,
      "dhw": 0.0,
-     "hs": -0.53
+     "hs": -0.54
     },
     {
      "date": "2027-01-06",
      "level": 0,
      "mhw": 1,
-     "sst": 28.84,
-     "anom": 0.64,
+     "sst": 28.89,
+     "anom": 0.69,
      "dhw": 0.0,
-     "hs": -0.58
+     "hs": -0.56
     },
     {
      "date": "2027-01-07",
      "level": 0,
      "mhw": 1,
-     "sst": 29.02,
-     "anom": 0.83,
+     "sst": 29.04,
+     "anom": 0.85,
      "dhw": 0.0,
-     "hs": -0.43
+     "hs": -0.41
     },
     {
      "date": "2027-01-08",
      "level": 0,
      "mhw": 1,
-     "sst": 29.18,
-     "anom": 1.0,
+     "sst": 29.32,
+     "anom": 1.14,
      "dhw": 0.0,
-     "hs": -0.22
+     "hs": -0.11
     },
     {
      "date": "2027-01-09",
-     "level": 0,
+     "level": 1,
      "mhw": 2,
-     "sst": 29.19,
-     "anom": 1.01,
+     "sst": 29.33,
+     "anom": 1.16,
      "dhw": 0.0,
-     "hs": -0.11
+     "hs": 0.01
+    },
+    {
+     "date": "2027-01-10",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.37,
+     "anom": 1.2,
+     "dhw": 0.0,
+     "hs": 0.06
     }
    ],
    "peak": {
-    "level": 0,
+    "level": 1,
     "date": "2027-01-09",
     "mhw": 2,
     "dhw": 0,
-    "sstMax": 29.19
+    "sstMax": 29.37
    },
-   "status": "No stress now; moderate marine heatwave in progress, forecast to become strong."
+   "status": "No stress now; forecast to reach Bleaching Watch by 9 Jan; moderate marine heatwave in progress, forecast to become strong."
   },
   {
    "id": "Th",
    "name": "Thaa",
    "now": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "level": 0,
-    "sst": 29.11,
-    "anom": 0.76,
-    "hs": -0.37,
+    "sst": 29.07,
+    "anom": 0.73,
+    "hs": -0.39,
     "dhw": 0.0,
     "mhw": 1,
-    "mhwFrac": 0.63,
-    "sstMax": 29.24,
-    "trend7": -0.21
+    "mhwFrac": 0.53,
+    "sstMax": 29.28,
+    "trend7": -0.16
    },
    "fc": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
      "sst": null,
@@ -1651,114 +1651,114 @@
      "hs": null
     },
     {
-     "date": "2027-01-01",
-     "level": 0,
-     "mhw": 1,
-     "sst": 29.09,
-     "anom": 0.76,
-     "dhw": 0.0,
-     "hs": -0.19
-    },
-    {
      "date": "2027-01-02",
      "level": 0,
      "mhw": 1,
-     "sst": 28.9,
-     "anom": 0.57,
+     "sst": 28.92,
+     "anom": 0.59,
      "dhw": 0.0,
-     "hs": -0.46
+     "hs": -0.42
     },
     {
      "date": "2027-01-03",
      "level": 0,
      "mhw": 1,
-     "sst": 28.86,
-     "anom": 0.54,
+     "sst": 28.82,
+     "anom": 0.5,
      "dhw": 0.0,
-     "hs": -0.55
+     "hs": -0.57
     },
     {
      "date": "2027-01-04",
      "level": 0,
      "mhw": 1,
      "sst": 28.87,
-     "anom": 0.55,
+     "anom": 0.56,
      "dhw": 0.0,
-     "hs": -0.52
+     "hs": -0.5
     },
     {
      "date": "2027-01-05",
      "level": 0,
      "mhw": 1,
-     "sst": 28.92,
-     "anom": 0.61,
+     "sst": 28.95,
+     "anom": 0.64,
      "dhw": 0.0,
-     "hs": -0.45
+     "hs": -0.44
     },
     {
      "date": "2027-01-06",
      "level": 0,
      "mhw": 1,
-     "sst": 28.95,
-     "anom": 0.65,
+     "sst": 28.98,
+     "anom": 0.68,
      "dhw": 0.0,
-     "hs": -0.43
+     "hs": -0.4
     },
     {
      "date": "2027-01-07",
      "level": 0,
      "mhw": 1,
-     "sst": 29.13,
-     "anom": 0.83,
+     "sst": 29.06,
+     "anom": 0.77,
      "dhw": 0.0,
-     "hs": -0.24
+     "hs": -0.34
     },
     {
      "date": "2027-01-08",
-     "level": 1,
+     "level": 0,
      "mhw": 2,
-     "sst": 29.25,
-     "anom": 0.96,
+     "sst": 29.31,
+     "anom": 1.02,
      "dhw": 0.0,
-     "hs": -0.04
+     "hs": -0.08
     },
     {
      "date": "2027-01-09",
      "level": 1,
      "mhw": 2,
-     "sst": 29.27,
-     "anom": 0.98,
+     "sst": 29.37,
+     "anom": 1.08,
      "dhw": 0.0,
-     "hs": 0.01
+     "hs": 0.15
+    },
+    {
+     "date": "2027-01-10",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.42,
+     "anom": 1.13,
+     "dhw": 0.0,
+     "hs": 0.21
     }
    ],
    "peak": {
     "level": 1,
-    "date": "2027-01-08",
+    "date": "2027-01-09",
     "mhw": 2,
     "dhw": 0,
-    "sstMax": 29.27
+    "sstMax": 29.42
    },
-   "status": "No stress now; forecast to reach Bleaching Watch by 8 Jan; moderate marine heatwave in progress, forecast to become strong."
+   "status": "No stress now; forecast to reach Bleaching Watch by 9 Jan; moderate marine heatwave in progress, forecast to become strong."
   },
   {
    "id": "L",
    "name": "Laamu",
    "now": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "level": 0,
-    "sst": 29.09,
-    "anom": 0.7,
-    "hs": -0.43,
+    "sst": 29.1,
+    "anom": 0.72,
+    "hs": -0.35,
     "dhw": 0.0,
     "mhw": 1,
-    "mhwFrac": 0.69,
-    "sstMax": 29.25,
-    "trend7": -0.23
+    "mhwFrac": 0.56,
+    "sstMax": 29.38,
+    "trend7": -0.25
    },
    "fc": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
      "sst": null,
@@ -1767,85 +1767,85 @@
      "hs": null
     },
     {
-     "date": "2027-01-01",
-     "level": 0,
-     "mhw": 0,
-     "sst": 28.81,
-     "anom": 0.43,
-     "dhw": 0.0,
-     "hs": -0.7
-    },
-    {
      "date": "2027-01-02",
      "level": 0,
      "mhw": 0,
-     "sst": 28.72,
-     "anom": 0.35,
+     "sst": 28.7,
+     "anom": 0.33,
      "dhw": 0.0,
-     "hs": -0.8
+     "hs": -0.78
     },
     {
      "date": "2027-01-03",
      "level": 0,
      "mhw": 0,
-     "sst": 28.7,
-     "anom": 0.33,
+     "sst": 28.63,
+     "anom": 0.26,
      "dhw": 0.0,
-     "hs": -0.83
+     "hs": -0.88
     },
     {
      "date": "2027-01-04",
      "level": 0,
      "mhw": 0,
-     "sst": 28.7,
-     "anom": 0.33,
+     "sst": 28.67,
+     "anom": 0.31,
      "dhw": 0.0,
-     "hs": -0.83
+     "hs": -0.84
     },
     {
      "date": "2027-01-05",
      "level": 0,
      "mhw": 0,
-     "sst": 28.76,
-     "anom": 0.4,
+     "sst": 28.77,
+     "anom": 0.41,
      "dhw": 0.0,
      "hs": -0.74
     },
     {
      "date": "2027-01-06",
      "level": 0,
-     "mhw": 0,
-     "sst": 28.82,
+     "mhw": 1,
+     "sst": 28.83,
      "anom": 0.47,
      "dhw": 0.0,
-     "hs": -0.68
+     "hs": -0.64
     },
     {
      "date": "2027-01-07",
      "level": 0,
-     "mhw": 0,
-     "sst": 29.04,
-     "anom": 0.69,
+     "mhw": 1,
+     "sst": 28.94,
+     "anom": 0.58,
      "dhw": 0.0,
-     "hs": -0.46
+     "hs": -0.5
     },
     {
      "date": "2027-01-08",
      "level": 0,
-     "mhw": 0,
-     "sst": 29.06,
-     "anom": 0.71,
+     "mhw": 1,
+     "sst": 29.19,
+     "anom": 0.84,
      "dhw": 0.0,
-     "hs": -0.45
+     "hs": -0.26
     },
     {
      "date": "2027-01-09",
      "level": 0,
-     "mhw": 0,
-     "sst": 29.03,
-     "anom": 0.68,
+     "mhw": 1,
+     "sst": 29.1,
+     "anom": 0.75,
      "dhw": 0.0,
-     "hs": -0.48
+     "hs": -0.36
+    },
+    {
+     "date": "2027-01-10",
+     "level": 0,
+     "mhw": 1,
+     "sst": 29.1,
+     "anom": 0.75,
+     "dhw": 0.0,
+     "hs": -0.38
     }
    ],
    "peak": {
@@ -1853,7 +1853,7 @@
     "date": null,
     "mhw": 1,
     "dhw": 0,
-    "sstMax": 29.09
+    "sstMax": 29.19
    },
    "status": "No stress now; moderate marine heatwave in progress."
   },
@@ -1861,20 +1861,20 @@
    "id": "GA",
    "name": "Gaafu Alif",
    "now": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "level": 1,
-    "sst": 29.44,
-    "anom": 1.0,
-    "hs": 0.02,
+    "sst": 29.25,
+    "anom": 0.8,
+    "hs": -0.15,
     "dhw": 0.0,
     "mhw": 1,
-    "mhwFrac": 1.0,
-    "sstMax": 29.63,
-    "trend7": 0.2
+    "mhwFrac": 0.94,
+    "sstMax": 29.47,
+    "trend7": -0.05
    },
    "fc": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
      "sst": null,
@@ -1883,65 +1883,172 @@
      "hs": null
     },
     {
-     "date": "2027-01-01",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.5,
-     "anom": 1.05,
-     "dhw": 0.0,
-     "hs": 0.69
-    },
-    {
      "date": "2027-01-02",
      "level": 1,
      "mhw": 2,
-     "sst": 29.39,
-     "anom": 0.94,
+     "sst": 29.21,
+     "anom": 0.76,
      "dhw": 0.0,
-     "hs": 0.65
+     "hs": 0.4
     },
     {
      "date": "2027-01-03",
      "level": 1,
      "mhw": 2,
-     "sst": 29.45,
-     "anom": 1.0,
+     "sst": 29.19,
+     "anom": 0.74,
+     "dhw": 0.0,
+     "hs": 0.44
+    },
+    {
+     "date": "2027-01-04",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.23,
+     "anom": 0.78,
+     "dhw": 0.0,
+     "hs": 0.42
+    },
+    {
+     "date": "2027-01-05",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.29,
+     "anom": 0.84,
+     "dhw": 0.0,
+     "hs": 0.52
+    },
+    {
+     "date": "2027-01-06",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.31,
+     "anom": 0.87,
+     "dhw": 0.0,
+     "hs": 0.56
+    },
+    {
+     "date": "2027-01-07",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.31,
+     "anom": 0.87,
+     "dhw": 0.0,
+     "hs": 0.48
+    },
+    {
+     "date": "2027-01-08",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.56,
+     "anom": 1.11,
+     "dhw": 0.0,
+     "hs": 0.63
+    },
+    {
+     "date": "2027-01-09",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.55,
+     "anom": 1.1,
+     "dhw": 0.0,
+     "hs": 0.66
+    },
+    {
+     "date": "2027-01-10",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.42,
+     "anom": 0.97,
+     "dhw": 0.0,
+     "hs": 0.44
+    }
+   ],
+   "peak": {
+    "level": 1,
+    "date": "2027-01-02",
+    "mhw": 2,
+    "dhw": 0,
+    "sstMax": 29.56
+   },
+   "status": "Bleaching Watch now; moderate marine heatwave in progress, forecast to become strong."
+  },
+  {
+   "id": "GDh",
+   "name": "Gaafu Dhaalu",
+   "now": {
+    "date": "2026-12-31",
+    "level": 1,
+    "sst": 29.35,
+    "anom": 0.83,
+    "hs": -0.07,
+    "dhw": 0.0,
+    "mhw": 1,
+    "mhwFrac": 0.91,
+    "sstMax": 29.5,
+    "trend7": 0.01
+   },
+   "fc": [
+    {
+     "date": "2027-01-01",
+     "level": 0,
+     "mhw": 0,
+     "sst": null,
+     "anom": null,
+     "dhw": 0.0,
+     "hs": null
+    },
+    {
+     "date": "2027-01-02",
+     "level": 1,
+     "mhw": 3,
+     "sst": 29.69,
+     "anom": 1.16,
+     "dhw": 0.0,
+     "hs": 0.84
+    },
+    {
+     "date": "2027-01-03",
+     "level": 1,
+     "mhw": 2,
+     "sst": 29.66,
+     "anom": 1.13,
      "dhw": 0.0,
      "hs": 0.7
     },
     {
      "date": "2027-01-04",
      "level": 1,
-     "mhw": 2,
-     "sst": 29.39,
-     "anom": 0.94,
+     "mhw": 3,
+     "sst": 29.69,
+     "anom": 1.17,
      "dhw": 0.0,
-     "hs": 0.6
+     "hs": 0.73
     },
     {
      "date": "2027-01-05",
      "level": 1,
-     "mhw": 2,
-     "sst": 29.34,
-     "anom": 0.9,
+     "mhw": 3,
+     "sst": 29.74,
+     "anom": 1.22,
      "dhw": 0.0,
-     "hs": 0.6
+     "hs": 0.75
     },
     {
      "date": "2027-01-06",
      "level": 1,
-     "mhw": 2,
-     "sst": 29.38,
-     "anom": 0.94,
+     "mhw": 3,
+     "sst": 29.7,
+     "anom": 1.17,
      "dhw": 0.0,
-     "hs": 0.7
+     "hs": 0.8
     },
     {
      "date": "2027-01-07",
      "level": 1,
      "mhw": 3,
-     "sst": 29.55,
-     "anom": 1.1,
+     "sst": 29.56,
+     "anom": 1.03,
      "dhw": 0.0,
      "hs": 0.79
     },
@@ -1949,164 +2056,57 @@
      "date": "2027-01-08",
      "level": 1,
      "mhw": 3,
-     "sst": 29.52,
-     "anom": 1.07,
+     "sst": 29.68,
+     "anom": 1.15,
      "dhw": 0.0,
-     "hs": 0.76
+     "hs": 0.92
     },
     {
      "date": "2027-01-09",
-     "level": 1,
-     "mhw": 2,
-     "sst": 29.41,
-     "anom": 0.97,
-     "dhw": 0.0,
-     "hs": 0.61
-    }
-   ],
-   "peak": {
-    "level": 1,
-    "date": "2027-01-07",
-    "mhw": 3,
-    "dhw": 0,
-    "sstMax": 29.55
-   },
-   "status": "Bleaching Watch now; moderate marine heatwave in progress, forecast to become severe."
-  },
-  {
-   "id": "GDh",
-   "name": "Gaafu Dhaalu",
-   "now": {
-    "date": "2026-12-30",
-    "level": 1,
-    "sst": 29.62,
-    "anom": 1.1,
-    "hs": 0.14,
-    "dhw": 0.0,
-    "mhw": 1,
-    "mhwFrac": 1.0,
-    "sstMax": 29.73,
-    "trend7": 0.36
-   },
-   "fc": [
-    {
-     "date": "2026-12-31",
-     "level": 0,
-     "mhw": 0,
-     "sst": null,
-     "anom": null,
-     "dhw": 0.0,
-     "hs": null
-    },
-    {
-     "date": "2027-01-01",
-     "level": 2,
-     "mhw": 3,
-     "sst": 30.07,
-     "anom": 1.54,
-     "dhw": 0.2,
-     "hs": 1.3
-    },
-    {
-     "date": "2027-01-02",
-     "level": 2,
-     "mhw": 3,
-     "sst": 29.94,
-     "anom": 1.41,
-     "dhw": 0.3,
-     "hs": 1.15
-    },
-    {
-     "date": "2027-01-03",
-     "level": 2,
-     "mhw": 3,
-     "sst": 29.92,
-     "anom": 1.4,
-     "dhw": 0.4,
-     "hs": 0.99
-    },
-    {
-     "date": "2027-01-04",
-     "level": 2,
-     "mhw": 3,
-     "sst": 29.85,
-     "anom": 1.32,
-     "dhw": 0.4,
-     "hs": 0.97
-    },
-    {
-     "date": "2027-01-05",
-     "level": 2,
-     "mhw": 3,
-     "sst": 29.78,
-     "anom": 1.25,
-     "dhw": 0.4,
-     "hs": 0.89
-    },
-    {
-     "date": "2027-01-06",
-     "level": 2,
-     "mhw": 3,
-     "sst": 29.72,
-     "anom": 1.19,
-     "dhw": 0.4,
-     "hs": 0.89
-    },
-    {
-     "date": "2027-01-07",
      "level": 2,
      "mhw": 3,
      "sst": 29.75,
      "anom": 1.22,
-     "dhw": 0.4,
-     "hs": 1.03
+     "dhw": 0.1,
+     "hs": 0.95
     },
     {
-     "date": "2027-01-08",
+     "date": "2027-01-10",
      "level": 2,
      "mhw": 3,
-     "sst": 29.78,
-     "anom": 1.25,
-     "dhw": 0.5,
-     "hs": 1.09
-    },
-    {
-     "date": "2027-01-09",
-     "level": 2,
-     "mhw": 3,
-     "sst": 29.77,
-     "anom": 1.23,
-     "dhw": 0.5,
-     "hs": 0.93
+     "sst": 29.71,
+     "anom": 1.18,
+     "dhw": 0.1,
+     "hs": 0.79
     }
    ],
    "peak": {
     "level": 2,
-    "date": "2027-01-01",
+    "date": "2027-01-09",
     "mhw": 3,
-    "dhw": 0.5,
-    "sstMax": 30.07
+    "dhw": 0.1,
+    "sstMax": 29.75
    },
-   "status": "Bleaching Watch now; forecast to reach Bleaching Warning by 1 Jan; moderate marine heatwave in progress, forecast to become severe."
+   "status": "Bleaching Watch now; forecast to reach Bleaching Warning by 9 Jan; moderate marine heatwave in progress, forecast to become severe."
   },
   {
    "id": "Gn",
    "name": "Fuvahmulah",
    "now": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "level": 1,
-    "sst": 29.76,
-    "anom": 1.2,
-    "hs": 0.23,
+    "sst": 29.48,
+    "anom": 0.93,
+    "hs": -0.05,
     "dhw": 0.0,
     "mhw": 1,
     "mhwFrac": 1.0,
-    "sstMax": 29.84,
-    "trend7": 0.34
+    "sstMax": 29.54,
+    "trend7": 0.03
    },
    "fc": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
      "sst": null,
@@ -2115,38 +2115,29 @@
      "hs": null
     },
     {
-     "date": "2027-01-01",
-     "level": 1,
-     "mhw": 0,
-     "sst": 29.5,
-     "anom": 0.94,
-     "dhw": 0.0,
-     "hs": -0.06
-    },
-    {
      "date": "2027-01-02",
      "level": 1,
      "mhw": 0,
-     "sst": 29.03,
-     "anom": 0.47,
+     "sst": 28.89,
+     "anom": 0.33,
      "dhw": 0.0,
-     "hs": -0.54
+     "hs": -0.68
     },
     {
      "date": "2027-01-03",
      "level": 1,
      "mhw": 0,
-     "sst": 28.88,
-     "anom": 0.31,
+     "sst": 28.86,
+     "anom": 0.29,
      "dhw": 0.0,
-     "hs": -0.69
+     "hs": -0.71
     },
     {
      "date": "2027-01-04",
      "level": 1,
      "mhw": 0,
-     "sst": 28.78,
-     "anom": 0.21,
+     "sst": 28.79,
+     "anom": 0.22,
      "dhw": 0.0,
      "hs": -0.72
     },
@@ -2154,46 +2145,55 @@
      "date": "2027-01-05",
      "level": 1,
      "mhw": 0,
-     "sst": 28.95,
-     "anom": 0.38,
+     "sst": 29.05,
+     "anom": 0.48,
      "dhw": 0.0,
-     "hs": -0.57
+     "hs": -0.48
     },
     {
      "date": "2027-01-06",
      "level": 0,
      "mhw": 0,
-     "sst": 29.04,
-     "anom": 0.46,
+     "sst": 28.95,
+     "anom": 0.38,
      "dhw": 0.0,
-     "hs": -0.5
+     "hs": -0.58
     },
     {
      "date": "2027-01-07",
      "level": 0,
      "mhw": 0,
-     "sst": 29.01,
-     "anom": 0.43,
+     "sst": 28.82,
+     "anom": 0.24,
      "dhw": 0.0,
-     "hs": -0.54
+     "hs": -0.71
     },
     {
      "date": "2027-01-08",
      "level": 0,
      "mhw": 0,
-     "sst": 29.07,
-     "anom": 0.48,
+     "sst": 29.01,
+     "anom": 0.42,
      "dhw": 0.0,
-     "hs": -0.47
+     "hs": -0.54
     },
     {
      "date": "2027-01-09",
      "level": 0,
      "mhw": 0,
-     "sst": 29.1,
-     "anom": 0.51,
+     "sst": 29.23,
+     "anom": 0.64,
      "dhw": 0.0,
-     "hs": -0.39
+     "hs": -0.29
+    },
+    {
+     "date": "2027-01-10",
+     "level": 0,
+     "mhw": 0,
+     "sst": 29.18,
+     "anom": 0.59,
+     "dhw": 0.0,
+     "hs": -0.32
     }
    ],
    "peak": {
@@ -2201,7 +2201,7 @@
     "date": null,
     "mhw": 1,
     "dhw": 0,
-    "sstMax": 29.76
+    "sstMax": 29.48
    },
    "status": "Bleaching Watch now; moderate marine heatwave in progress."
   },
@@ -2209,20 +2209,20 @@
    "id": "S",
    "name": "Addu",
    "now": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "level": 1,
-    "sst": 29.69,
-    "anom": 1.16,
-    "hs": 0.2,
+    "sst": 29.55,
+    "anom": 1.02,
+    "hs": 0.08,
     "dhw": 0.2,
     "mhw": 1,
     "mhwFrac": 1.0,
-    "sstMax": 29.72,
-    "trend7": 0.22
+    "sstMax": 29.59,
+    "trend7": 0.01
    },
    "fc": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "level": 0,
      "mhw": 0,
      "sst": null,
@@ -2231,47 +2231,38 @@
      "hs": null
     },
     {
-     "date": "2027-01-01",
-     "level": 1,
-     "mhw": 1,
-     "sst": 29.69,
-     "anom": 1.16,
-     "dhw": 0.1,
-     "hs": 0.2
-    },
-    {
      "date": "2027-01-02",
      "level": 1,
-     "mhw": 1,
-     "sst": 29.42,
-     "anom": 0.88,
+     "mhw": 0,
+     "sst": 29.18,
+     "anom": 0.64,
      "dhw": 0.1,
-     "hs": -0.03
+     "hs": -0.29
     },
     {
      "date": "2027-01-03",
      "level": 1,
-     "mhw": 1,
-     "sst": 29.3,
-     "anom": 0.76,
+     "mhw": 0,
+     "sst": 29.06,
+     "anom": 0.52,
      "dhw": 0.1,
-     "hs": -0.13
+     "hs": -0.4
     },
     {
      "date": "2027-01-04",
      "level": 1,
      "mhw": 1,
-     "sst": 29.4,
-     "anom": 0.85,
+     "sst": 29.36,
+     "anom": 0.81,
      "dhw": 0.1,
-     "hs": -0.06
+     "hs": -0.11
     },
     {
      "date": "2027-01-05",
      "level": 1,
      "mhw": 1,
-     "sst": 29.54,
-     "anom": 0.99,
+     "sst": 29.57,
+     "anom": 1.02,
      "dhw": 0.1,
      "hs": 0.11
     },
@@ -2279,37 +2270,46 @@
      "date": "2027-01-06",
      "level": 1,
      "mhw": 1,
-     "sst": 29.4,
-     "anom": 0.85,
+     "sst": 29.48,
+     "anom": 0.92,
      "dhw": 0.1,
-     "hs": 0.03
+     "hs": 0.07
     },
     {
      "date": "2027-01-07",
      "level": 1,
      "mhw": 1,
-     "sst": 29.27,
-     "anom": 0.71,
+     "sst": 29.12,
+     "anom": 0.56,
      "dhw": 0.0,
-     "hs": -0.21
+     "hs": -0.33
     },
     {
      "date": "2027-01-08",
      "level": 1,
      "mhw": 1,
-     "sst": 29.4,
-     "anom": 0.84,
+     "sst": 29.27,
+     "anom": 0.7,
      "dhw": 0.0,
-     "hs": -0.05
+     "hs": -0.21
     },
     {
      "date": "2027-01-09",
      "level": 1,
      "mhw": 1,
-     "sst": 29.43,
-     "anom": 0.85,
+     "sst": 29.47,
+     "anom": 0.9,
      "dhw": 0.0,
-     "hs": -0.04
+     "hs": 0.01
+    },
+    {
+     "date": "2027-01-10",
+     "level": 1,
+     "mhw": 1,
+     "sst": 29.5,
+     "anom": 0.92,
+     "dhw": 0.0,
+     "hs": 0.02
     }
    ],
    "peak": {
@@ -2317,7 +2317,7 @@
     "date": null,
     "mhw": 1,
     "dhw": 0.2,
-    "sstMax": 29.69
+    "sstMax": 29.57
    },
    "status": "Bleaching Watch now (heat stress 0.2 \u00b0C-weeks); moderate marine heatwave in progress."
   }
@@ -2325,31 +2325,32 @@
  "national": {
   "now": 1,
   "peak": 2,
-  "mhwNow": 1,
+  "mhwNow": 2,
   "mhwPeak": 3,
   "affected": [
    "Gaafu Dhaalu",
-   "Gaafu Alif",
    "Haa Alif",
-   "Noonu",
+   "Alif Dhaal",
+   "Dhaalu",
+   "Faafu",
+   "Gaafu Alif",
    "Haa Dhaalu",
-   "Raa",
+   "Meemu",
+   "Noonu",
    "Thaa",
    "Addu",
    "Fuvahmulah",
    "Alif Alif",
-   "Alif Dhaal",
    "Baa",
-   "Dhaalu",
-   "Faafu",
-   "Lhaviyani",
-   "Meemu",
-   "Shaviyani",
    "Kaafu (Mal\u00e9)",
-   "Laamu"
+   "Lhaviyani",
+   "Raa",
+   "Shaviyani",
+   "Laamu",
+   "Vaavu"
   ],
-  "headline": "Bleaching Warning for Gaafu Dhaalu, Gaafu Alif, Haa Alif, Noonu, Haa Dhaalu and others."
+  "headline": "Bleaching Warning for Gaafu Dhaalu, Haa Alif, Alif Dhaal, Dhaalu, Faafu and others."
  },
- "issued": "2027-01-01T03:59:31Z",
+ "issued": "2027-01-02T01:40:21Z",
  "demo": false
 }
